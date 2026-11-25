@@ -3,6 +3,7 @@ import Link from "next/link";
 import ContactCTAButton from "../../../components/ContactCTAButton";
 import { JsonLd } from "@/components/JsonLd";
 import { buildSoftwareApplicationSchema } from "@/lib/schema";
+import UpsellSiteWeb from "@/components/UpsellSiteWeb";
 
 export const metadata: Metadata = {
   title: {
@@ -309,6 +310,12 @@ export default function FactureScanIAPage() {
             .
           </p>
         </section>
+
+        {/* Maillage vers l'offre Site Web (cheval de Troie inverse) */}
+        <UpsellSiteWeb
+          toolName="FactureScan IA"
+          intro="FactureScan IA vous rend des heures chaque semaine… mais ces heures ne servent à rien si les chantiers et les commandes n'arrivent pas. Le site web est la pompe d'aspiration qui alimente votre activité."
+        />
         {/* Conclusion */}
         <section className="mb-12 p-8 bg-gray-900/60 border border-gray-800 rounded-2xl">
           <h2 className="text-2xl font-bold text-white mb-4">Conclusion</h2>

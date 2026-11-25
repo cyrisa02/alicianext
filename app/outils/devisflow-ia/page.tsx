@@ -3,6 +3,7 @@ import Link from "next/link";
 import ContactCTAButton from "../../../components/ContactCTAButton";
 import { JsonLd } from "@/components/JsonLd";
 import { buildSoftwareApplicationSchema } from "@/lib/schema";
+import UpsellSiteWeb from "@/components/UpsellSiteWeb";
 
 export const metadata: Metadata = {
   title: {
@@ -295,6 +296,11 @@ export default function DevisFlowIAPage() {
             ))}
           </div>
         </section>
+        {/* Maillage vers l'offre Site Web (cheval de Troie inverse) */}
+        <UpsellSiteWeb
+          toolName="DevisFlow IA"
+          intro="Un devis envoyé en 10 secondes, c'est redoutable… à condition qu'un prospect vous trouve d'abord. Si votre site date de 2012 ou n'existe pas, l'outil tourne à vide."
+        />
         {/* Conclusion */}
         <section className="mb-12 p-8 bg-gray-900/60 border border-gray-800 rounded-2xl">
           <h2 className="text-2xl font-bold text-white mb-4">Conclusion</h2>
