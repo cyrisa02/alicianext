@@ -4,17 +4,21 @@ import ContactCTAButton from "../../components/ContactCTAButton";
 
 export const metadata: Metadata = {
   title: {
-    default: "Nos Outils IA | AlicIA-GPT — DevisFlow IA & FactureScan IA",
+    default:
+      "Nos Outils IA | AlicIA-GPT — DevisFlow IA, FactureScan IA, PostFlow IA & MemoBot",
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Découvrez nos outils IA sur-mesure pour artisans et PME : DevisFlow IA (devis en 10 secondes) et FactureScan IA (comptabilité automatisée). Solutions souveraines, conformes RGPD et IA Act.",
+    "Découvrez nos outils IA sur-mesure pour artisans et PME : DevisFlow IA (devis en 10 secondes), FactureScan IA (comptabilité automatisée), PostFlow IA (posts réseaux sociaux en 30 secondes) et MemoBot. Solutions souveraines, conformes RGPD et IA Act.",
   keywords: [
     "outils IA artisans",
     "DevisFlow IA",
     "FactureScan IA",
+    "PostFlow IA",
+    "MemoBot",
     "automatisation devis",
     "automatisation factures",
+    "générateur de posts IA",
     "IA comptabilité",
     "IA devis artisan",
     "logiciel IA PME",
@@ -26,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Nos Outils IA | AlicIA-GPT",
     description:
-      "DevisFlow IA et FactureScan IA : deux outils IA souverains pour automatiser vos devis et votre comptabilité.",
+      "DevisFlow IA, FactureScan IA, PostFlow IA et MemoBot : quatre outils IA souverains pour automatiser vos devis, votre comptabilité, vos réseaux sociaux et votre base de connaissances.",
     type: "website",
     locale: "fr_FR",
     siteName: "AlicIA-GPT",
@@ -35,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Nos Outils IA | AlicIA-GPT",
     description:
-      "DevisFlow IA et FactureScan IA : deux outils IA souverains pour automatiser vos devis et votre comptabilité.",
+      "Quatre outils IA souverains pour automatiser vos devis, votre comptabilité, vos posts réseaux sociaux et votre base de connaissances.",
   },
 };
 
@@ -45,7 +49,7 @@ const OutilsPage = () => {
     "@type": "CollectionPage",
     name: "Outils IA AlicIA-GPT",
     description:
-      "Collection d'outils IA souverains pour artisans et PME : DevisFlow IA et FactureScan IA.",
+      "Collection d'outils IA souverains pour artisans et PME : DevisFlow IA, FactureScan IA, PostFlow IA et MemoBot.",
     url: "https://alicia-gpt.com/outils",
     isPartOf: {
       "@type": "WebSite",
@@ -86,6 +90,21 @@ const OutilsPage = () => {
       couleur: "#00FFB3",
     },
     {
+      slug: "postflow-ia",
+      titre: "PostFlow IA",
+      sousTitre: "Vos posts réseaux sociaux en 30 secondes",
+      description:
+        "Une photo de votre chantier fini, et PostFlow IA rédige un post Facebook et Instagram prêt à publier : texte accrocheur, hashtags locaux, appel à l'action. Fini l'écran blanc devant votre page Facebook.",
+      image: "/images/post-fb.png",
+      benefices: [
+        "2 à 3 posts par semaine sans y passer une heure",
+        "Hashtags géolocalisés pour toucher vos prospects locaux",
+        "Image professionnelle : storytelling et ton humain",
+        "Multi-métiers : tous les artisans du bâtiment",
+      ],
+      couleur: "#8B5CF6",
+    },
+    {
       slug: "memobot",
       titre: "MemoBot",
       sousTitre: "L'assistant IA qui répond à la place du dirigeant",
@@ -124,7 +143,6 @@ const OutilsPage = () => {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-
       <main className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
         {/* En-tête de page */}
         <div className="text-center mb-12">
@@ -135,7 +153,7 @@ const OutilsPage = () => {
             Des logiciels IA pensés pour les artisans et les PME
           </h1>
           <p className="text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            Deux outils souverains, hébergés en Europe, conformes RGPD et IA
+            Cinq outils souverains, hébergés en Europe, conformes RGPD et IA
             Act. Conçus pour éliminer vos tâches répétitives et vous rendre du
             temps de production.
           </p>
@@ -174,7 +192,6 @@ const OutilsPage = () => {
                   SaaS Souverain
                 </span>
               </div>
-
               {/* Contenu */}
               <div className="p-6">
                 <h2 className="text-2xl font-bold text-white mb-1">
@@ -189,7 +206,6 @@ const OutilsPage = () => {
                 <p className="text-gray-400 text-sm leading-relaxed mb-5">
                   {outil.description}
                 </p>
-
                 {/* Bénéfices */}
                 <ul className="space-y-2 mb-5">
                   {outil.benefices.map((benefice, i) => (
@@ -207,7 +223,6 @@ const OutilsPage = () => {
                     </li>
                   ))}
                 </ul>
-
                 {/* CTA */}
                 <div className="flex items-center gap-2 text-sm font-semibold group-hover:gap-3 transition-all">
                   <span style={{ color: outil.couleur }}>

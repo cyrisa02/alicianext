@@ -19,6 +19,13 @@ const projects = [
     slug: "memobot-assistant-ia-base-connaissances-pme",
   },
   {
+    image: "/images/post-fb.png",
+    year: 2026,
+    name: "Community Manager pour artisan",
+    type: "Développement sur-mesure",
+    slug: "atelier-artisan-ai-posts-reseaux-sociaux",
+  },
+  {
     image: "/images/seo-ga4.jpg",
     year: 2026,
     name: "Optimisation SEO Local",
