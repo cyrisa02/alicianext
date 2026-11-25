@@ -23,6 +23,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
 
+    // 🎁 Nouvelles offres (Produit d'appel)
+    {
+      route: "/offres/site-web-450",
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+    },
+
     // 🛠️ Services
     { route: "/rh", priority: 0.7, changeFrequency: "monthly" as const },
     {
