@@ -29,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       changeFrequency: "monthly" as const,
     },
+    {
+      url: "/offres/audit-express-ia",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
 
     // 🛠️ Services
     { route: "/rh", priority: 0.7, changeFrequency: "monthly" as const },

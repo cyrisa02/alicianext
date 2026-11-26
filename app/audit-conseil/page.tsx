@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ContactCTAButton from "../../components/ContactCTAButton";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: {
@@ -49,7 +50,6 @@ export const metadata: Metadata = {
 };
 
 const AuditConseilPage = () => {
-  // Données structurées JSON-LD pour le SEO Local et GEO (ChatGPT Search / Google AI Overviews)
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -73,7 +73,6 @@ const AuditConseilPage = () => {
 
   return (
     <div className="bg-[#0A0A0A] text-gray-300 antialiased min-h-screen pt-24 pb-16">
-      {/* Injection du schéma JSON-LD */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -207,11 +206,11 @@ const AuditConseilPage = () => {
           </div>
         </section>
 
-        {/* Grille Tarifaire Transparente & Financements */}
+        {/* Grille Tarifaire Transparente — 3 options distinctes */}
         <section className="mb-16 p-8 bg-gradient-to-b from-gray-900/80 to-gray-900/40 border border-gray-800 rounded-2xl">
           <div className="text-center max-w-2xl mx-auto mb-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
-              Des formules claires, adaptées aux TPE et PME
+              Trois formules claires, adaptées aux TPE et PME
             </h2>
             <p className="text-gray-400 text-sm">
               Toutes nos prestations de conseil et de formation peuvent faire
@@ -220,43 +219,90 @@ const AuditConseilPage = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-            <div className="p-6 bg-gray-900 border border-gray-800 rounded-xl flex flex-col justify-between">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            {/* Option 1 — Audit Express Application IA */}
+            <div className="p-6 bg-gray-900 border border-[#00FFB3]/40 rounded-xl flex flex-col justify-between relative shadow-lg shadow-[#00FFB3]/5">
+              <div className="absolute -top-3 left-6 bg-[#00FFB3] text-[#0A0A0A] text-xs font-bold px-3 py-1 rounded-full">
+                Porte d'entrée
+              </div>
               <div>
                 <span className="text-xs font-semibold text-[#00FFB3] uppercase tracking-wider">
-                  Format Express
+                  Application IA ciblée
                 </span>
                 <h3 className="text-xl font-bold text-white mt-1 mb-2">
-                  Audit Express (Demi-journée)
+                  Audit Express Application IA
                 </h3>
-                <p className="text-2xl font-extrabold text-white mb-4">
-                  210 €{" "}
-                  <span className="text-xs font-normal text-gray-400">HT</span>
+                <p className="text-2xl font-extrabold text-white mb-1">
+                  150 €{" "}
+                  <span className="text-xs font-normal text-gray-400">TTC</span>
                 </p>
+                <p className="text-xs text-gray-500 mb-4">(125 € HT)</p>
                 <p className="text-sm text-gray-300 mb-4">
-                  Analyse ciblée de 1 à 2 processus prioritaires (ex : gestion
-                  des devis ou tri des factures) et plan d'action rapide.
+                  Diagnostic en 48h sur{" "}
+                  <strong className="text-white">
+                    une application IA précise
+                  </strong>{" "}
+                  : rentabilité, faisabilité, sûreté. 150 € TTC intégralement
+                  déduits du devis si l'application est mise en place sous 30
+                  jours.
                 </p>
               </div>
               <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
-                ✓ Idéal pour un premier diagnostic sans engagement
+                ✓ Risque quasi nul • Déduit si vous lancez le projet
+              </div>
+              <Link
+                href="/offres/audit-express-ia"
+                className="mt-4 inline-flex items-center justify-center px-4 py-2 bg-[#00FFB3]/10 border border-[#00FFB3]/40 text-[#00FFB3] text-sm font-semibold rounded-lg hover:bg-[#00FFB3]/20 transition-colors"
+              >
+                Voir le détail →
+              </Link>
+            </div>
+
+            {/* Option 2 — Audit de Processus */}
+            <div className="p-6 bg-gray-900 border border-gray-800 rounded-xl flex flex-col justify-between">
+              <div>
+                <span className="text-xs font-semibold text-[#6366F1] uppercase tracking-wider">
+                  Cartographie opérationnelle
+                </span>
+                <h3 className="text-xl font-bold text-white mt-1 mb-2">
+                  Audit de Processus
+                </h3>
+                <p className="text-2xl font-extrabold text-white mb-1">
+                  210 €{" "}
+                  <span className="text-xs font-normal text-gray-400">HT</span>
+                </p>
+                <p className="text-xs text-gray-500 mb-4">
+                  (252 € TTC) • Demi-journée
+                </p>
+                <p className="text-sm text-gray-300 mb-4">
+                  Analyse ciblée de 1 à 2 processus prioritaires (ex : gestion
+                  des devis, tri des factures) avec plan d'action rapide et
+                  chiffrage des gains.
+                </p>
+              </div>
+              <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
+                ✓ Idéal pour un premier diagnostic structuré
               </div>
             </div>
 
+            {/* Option 3 — Audit Complet & Stratégie */}
             <div className="p-6 bg-gray-900 border border-[#6366F1]/50 rounded-xl flex flex-col justify-between relative shadow-lg shadow-[#6366F1]/10">
               <div className="absolute -top-3 right-6 bg-[#6366F1] text-white text-xs font-bold px-3 py-1 rounded-full">
-                Le plus populaire
+                Le plus complet
               </div>
               <div>
                 <span className="text-xs font-semibold text-[#6366F1] uppercase tracking-wider">
-                  Transformation Totale
+                  Transformation totale
                 </span>
                 <h3 className="text-xl font-bold text-white mt-1 mb-2">
-                  Audit Complet & Stratégie (1 Jour)
+                  Audit Complet & Stratégie
                 </h3>
-                <p className="text-2xl font-extrabold text-white mb-4">
+                <p className="text-2xl font-extrabold text-white mb-1">
                   450 €{" "}
                   <span className="text-xs font-normal text-gray-400">HT</span>
+                </p>
+                <p className="text-xs text-gray-500 mb-4">
+                  (540 € TTC) • 1 journée
                 </p>
                 <p className="text-sm text-gray-300 mb-4">
                   Analyse complète de 3 à 5 processus, remise d'une feuille de
@@ -301,7 +347,6 @@ const AuditConseilPage = () => {
               — Colette, Consultante indépendante, Soissons (02)
             </p>
           </div>
-
           <div className="p-6 bg-gray-900/50 border border-gray-800 rounded-xl flex flex-col justify-between">
             <div>
               <div className="flex mb-3">
