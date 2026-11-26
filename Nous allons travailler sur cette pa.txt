@@ -1,0 +1,39 @@
+Nous allons travailler sur cette page et corriger les points de friction en priorité
+
+Trois cibles dans la même page : créateurs d’entreprise (setup mail, cloud, vitrine), agents/chasseurs/investisseurs immobiliers (Immo Sniper / Immo Signal), et artisans via l’encart UpsellSiteWeb sur DevisFlow IA. 
+Un créateur qui vient pour sa messagerie et son site peut se sentir perdu face à la PropTech, et un chasseur immo cherche un outil métier avant tout.
+Du jargon technique qui refroidit les non-initiés : des termes comme PostGIS, IMAP Gmail, Docker, JWT Auth, Playwright, Leaflet ou N8N/Make n’ont aucun intérêt commercial pour un créateur ou un agent immobilier.
+
+Traduis-les en bénéfices : veille automatique, comparaison aux prix réels du marché, alertes instantanées, zéro double saisie. 
+Un positionnement « créateur » parfois flou : sur le terrain, un « créateur d’entreprise » peut être un artisan, un commerçant, un consultant ou un futur agent immobilier.
+Les besoins et les budgets ne sont pas les mêmes.
+Un encart qui détourne du sujet : l’encart DevisFlow IA parle d’un site qui date de 2012 alors que la page cible des créateurs qui lancent leur activité.
+
+Pistes d'amélioration concrètes
+
+Recentrer la page sur l’offre cœur « Démarrage & Setup Créateur » (messagerie, sécurité/sauvegardes, site vitrine local, automatisations simples) et renvoyer Immo Sniper / Immo Signal vers une page dédiée « Immo & PropTech » avec un lien clair depuis cette page.
+
+Remplacer le jargon technique par des résultats chiffrés ou concrets : par exemple ce que l’outil fait gagner comme temps ou comme avantage en visite/négociation, en gardant la stack technique dans un petit bloc discret ou dans le PDF mode d'emploi.
+
+Clarifier ce qui est inclus dans le « Forfait Business Setup » à 350 € HT : préciser le périmètre exact du site vitrine (nombre de pages, mise en ligne, SEO local de base) pour éviter toute ambiguïté et rassurer sur le rapport qualité-prix.Tester l’accroche terrain : en appel ou en rendez-vous local, parler d’abord de « démarrer proprement sans perdre des semaines sur l’informatique ni payer des outils inutiles » avant de parler d’IA.
+
+Pourquoi deux pages fonctionnent mieux
+
+Deux décisions d’achat différentes : un créateur qui lance son activité cherche d’abord de la sécurité, de l’organisation, un site vitrine et un budget maîtrisé (350 € HT ou 50 € HT/h).
+
+Un agent immobilier, chasseur ou investisseur cherche d’abord un avantage concurrentiel pour repérer des biens et négocier.
+
+Un SEO local et métier plus net : une page dédiée aux créateurs/TPE capte les recherches sur le lancement et le setup local, tandis qu’une page dédiée à la PropTech capte les recherches immobilières (veille, estimation, opportunités, négociation) sans diluer le message.
+
+Un discours plus direct : tu peux adapter l’accroche, les exemples concrets et l’appel à l’action à chaque profil dès les premières secondes.
+
+Comment articuler les deux pages sans te couper de leads
+
+Page 1 — Soutien & Setup Créateurs / TPE : centrée sur les fondations numériques (messagerie, sécurité/sauvegardes, site vitrine, automatisations simples) et les formules tarifaires de lancement. Tu ajoutes un encart simple du type : « Vous lancez une activité dans l’immobilier ou l’investissement ? Découvrez nos outils dédiés Immo Sniper et Immo Signal ».
+
+Page 2 — Solutions PropTech (Immo Sniper & Immo Signal) : centrée sur la détection d’opportunités, la comparaison au marché local et l’aide à la négociation, avec téléchargement des modes d’emploi et demande de démo. Tu ajoutes en bas un renvoi discret : « Besoin de structurer votre activité ou votre site vitrine en parallèle ? Voir l’offre Setup Créateurs ».
+
+Et les artisans (DevisFlow IA) ? Si tu as déjà une page ou une offre dédiée aux artisans/devis, fais pointer l’encart uniquement vers la bonne cible plutôt que de l’afficher au milieu d’une page créateurs. voici le lien https://www.alicia-gpt.com/outils/devisflow-ia 
+
+Donne moi les deux fichiers complets
+

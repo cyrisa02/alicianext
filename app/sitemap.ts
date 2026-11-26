@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
 
-    // 🎁 Nouvelles offres (Produit d'appel)
+    // 🎁 Nouvelles offres (Produit d'appel & Cheval de Troie)
     {
       route: "/offres/site-web-450",
       priority: 0.9,
@@ -59,12 +59,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
 
-    // 🎯 Pages de soutien
+    // 🎯 Pages de soutien et Conversion (Mises à jour)
     {
       route: "/soutien-createurs",
-      priority: 0.6,
+      priority: 0.8,
       changeFrequency: "monthly" as const,
-    },
+    }, // Priorité augmentée : page pilier de conversion
+    {
+      route: "/solutions-proptech",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    }, // NOUVEAU : Page dédiée Immo Sniper / Signal
     {
       route: "/soutien-etudiants-professeurs",
       priority: 0.6,

@@ -2,14 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ContactCTAButton from "../../../components/ContactCTAButton";
 import { JsonLd } from "@/components/JsonLd";
-// Note : Assure-toi que ta librairie supporte un schéma "Service".
-// Sinon, remplace buildServiceSchema par ta fonction actuelle et adapte les clés.
-import { buildServiceSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: {
     default:
-      "Site Web Vitrine à 450 € : votre présence locale en 7 jours | AlicIA-GPT",
+      "Site Web Vitrine à 450 € TTC : votre présence locale en 7 jours | AlicIA-GPT",
     template: "%s | AlicIA-GPT",
   },
   description:
@@ -28,7 +25,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Cyril Gourdon" }],
   openGraph: {
     title:
-      "Site Web Vitrine à 450 € : votre présence locale en 7 jours | AlicIA-GPT",
+      "Site Web Vitrine à 450 € TTC : votre présence locale en 7 jours | AlicIA-GPT",
     description:
       "Votre site web pro, rapide et optimisé pour les recommandations locales, livré en 7 jours pour 450 €. Hébergement 1ʳᵉ année inclus.",
     type: "website",
@@ -37,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Site Web Vitrine à 450 € | AlicIA-GPT",
+    title: "Site Web Vitrine à 450 € TTC | AlicIA-GPT",
     description:
       "Un site web pro, rapide et optimisé pour les recommandations locales, pour 450 €. Livré en 7 jours.",
   },
@@ -66,8 +63,15 @@ const serviceData = {
     "@type": "Offer",
     price: "450",
     priceCurrency: "EUR",
+    // ✅ Ajout crucial pour lever l'ambiguïté HT/TTC
+    priceSpecification: {
+      "@type": "PriceSpecification",
+      price: "450",
+      priceCurrency: "EUR",
+      valueAddedTaxIncluded: true, // Indique explicitement que les 450 € sont TTC
+    },
     description:
-      "450 € TTC. Inclut la création du site et la 1ʳᵉ année d'hébergement. Nom de domaine offert la 1ʳᵉ année. Pack de maintenance optionnel à 25 €/mois dès l'année 2.",
+      "450 € TTC (soit 375 € HT). Inclut la création du site et la 1ʳᵉ année d'hébergement. Nom de domaine offert la 1ʳᵉ année. Pack de maintenance optionnel à 25 € TTC/mois dès l'année 2.",
     availability: "https://schema.org/InStock",
   },
 };
@@ -105,7 +109,7 @@ export default function SiteWeb450Page() {
             🚀 Offre d'appel • Prix unique
           </span>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-6">
-            Votre site web pro, livré en 7 jours* pour 450 €
+            Votre site web pro, livré en 7 jours* pour 450 € TTC
           </h1>
           <p className="text-sm text-gray-400 mb-4 italic">
             *Le délai de 7 jours démarre dès réception de vos éléments (photos,
@@ -183,7 +187,7 @@ export default function SiteWeb450Page() {
         {/* Section Ce que comprend l'offre */}
         <section className="mb-12 p-8 bg-gradient-to-b from-gray-900/80 to-gray-900/40 border border-gray-800 rounded-2xl">
           <h2 className="text-2xl font-bold text-white mb-6">
-            Ce que comprend le forfait 450 €
+            Ce que comprend le forfait 450 € TTC
           </h2>
           <div className="space-y-6">
             <div className="flex gap-4">
@@ -261,7 +265,7 @@ export default function SiteWeb450Page() {
             Pourquoi c'est le point de départ idéal ?
           </h2>
           <p className="text-gray-300 leading-relaxed mb-6">
-            Le site web à 450 € n'est pas une fin en soi. C'est votre{" "}
+            Le site web à 450 € TTC n'est pas une fin en soi. C'est votre{" "}
             <strong className="text-white">fondation digitale</strong>. Une fois
             cette base solide en place, on peut brancher des moteurs de
             croissance :
@@ -269,12 +273,12 @@ export default function SiteWeb450Page() {
           <div className="space-y-4">
             {[
               {
-                titre: "Pack Sérénité (25 €/mois)",
+                titre: "Pack Sérénité (25 € TTC/mois)",
                 desc: "On héberge, on sécurise, on sauvegarde, on met à jour, et on modifie vos contenus. Vous ne pensez plus à rien.",
                 href: "/offres",
               },
               {
-                titre: "Forfait Visibilité Locale (150 €/mois)",
+                titre: "Forfait Visibilité Locale (150 € TTC/mois)",
                 desc: "On gère vos avis Google, on publie vos actualités, et on optimise votre présence pour que vous restiez le premier choix dans votre ville.",
                 href: "/offres",
               },
@@ -346,7 +350,7 @@ export default function SiteWeb450Page() {
               </span>
               <p className="text-gray-300 text-sm leading-relaxed">
                 <strong className="text-white">
-                  À partir de l'année 2, le Pack Sérénité (25 €/mois)
+                  À partir de l'année 2, le Pack Sérénité (25 € TTC/mois)
                 </strong>{" "}
                 couvre hébergement, domaine, SSL, sauvegardes, mises à jour et 1
                 heure de modifications. C'est optionnel, mais c'est ce qui garde
@@ -398,7 +402,7 @@ export default function SiteWeb450Page() {
             pas.
           </p>
           <p className="text-gray-200 text-lg font-semibold italic">
-            Pour 450 €, vous n'achetez pas juste un site. Vous achetez la
+            Pour 450 € TTC, vous n'achetez pas juste un site. Vous achetez la
             tranquillité d'esprit et la première brique de votre automatisation.
           </p>
         </section>
