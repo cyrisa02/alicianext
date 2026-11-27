@@ -223,10 +223,10 @@ const SoutienCreateursPage = () => {
                   Site Web Vitrine Pro
                 </h3>
                 <p className="text-2xl font-extrabold text-white mb-1">
-                  450 €{" "}
-                  <span className="text-xs font-normal text-gray-400">TTC</span>
+                  375 €{" "}
+                  <span className="text-xs font-normal text-gray-400">HT</span>
                 </p>
-                <p className="text-xs text-gray-500 mb-4">(375 € HT)</p>
+                <p className="text-xs text-gray-500 mb-4">(450 € TTC)</p>
                 <p className="text-sm text-gray-300 mb-4">
                   Lancez votre activité avec une vitrine rapide et moderne,
                   conçue pour être trouvée localement (Google & IA). Hébergement
@@ -242,7 +242,7 @@ const SoutienCreateursPage = () => {
                 href="/offres/site-web-450"
                 className="inline-flex items-center justify-center gap-2 bg-[#00FFB3] hover:bg-[#00FFB3]/90 text-[#0A0A0A] px-4 py-3 rounded-xl text-sm font-semibold transition-all shadow-md w-full"
               >
-                Voir le détail du forfait 450 €
+                Voir le détail du forfait 450 € TTC
                 <svg
                   className="w-4 h-4"
                   fill="none"

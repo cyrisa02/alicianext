@@ -213,7 +213,7 @@ const SoutienSeniorsPage = () => {
             <div className="p-6 bg-gray-900 border border-gray-800 rounded-xl flex flex-col justify-between">
               <div>
                 <span className="text-xs font-semibold text-[#00FFB3] uppercase tracking-wider">
-                  Libre
+                  Libre 2
                 </span>
                 <h3 className="text-xl font-bold text-white mt-1 mb-2">
                   À la Séance
@@ -221,7 +221,7 @@ const SoutienSeniorsPage = () => {
                 <p className="text-2xl font-extrabold text-white mb-4">
                   30 €{" "}
                   <span className="text-xs font-normal text-gray-400">
-                    HT / heure
+                    HT / heure soit 36 € TTC
                   </span>
                 </p>
                 <p className="text-sm text-gray-300 mb-4">

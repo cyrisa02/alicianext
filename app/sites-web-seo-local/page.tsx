@@ -256,7 +256,9 @@ const SitesSeoLocalPage = () => {
                 </h3>
                 <p className="text-2xl font-extrabold text-white mb-4">
                   450 €{" "}
-                  <span className="text-xs font-normal text-gray-400">HT</span>
+                  <span className="text-xs font-normal text-gray-400">
+                    TTC soit 375 € HT
+                  </span>
                 </p>
                 <p className="text-sm text-gray-300 mb-4">
                   Nom de domaine, hébergement 1 an, design sur-mesure,
@@ -281,9 +283,9 @@ const SitesSeoLocalPage = () => {
                   Formule « Visibilité Locale »
                 </h3>
                 <p className="text-2xl font-extrabold text-white mb-4">
-                  150 €{" "}
+                  96 €{" "}
                   <span className="text-xs font-normal text-gray-400">
-                    HT / mois
+                    TTC soit 80 HT / mois
                   </span>
                 </p>
                 <p className="text-sm text-gray-300 mb-4">

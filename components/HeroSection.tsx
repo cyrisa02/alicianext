@@ -30,6 +30,9 @@ const HeroSection: React.FC = () => {
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#6366F1] to-[#00FFB3]">
             gagnez des clients et du temps
           </span>
+          <p className="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 mb-8 animate-fade-in-up animation-delay-400 leading-relaxed">
+            Artisan - PME/TPE - Commerçant
+          </p>
         </h1>
 
         {/* Sous-titre clair : création de site web + IA + territoire */}
