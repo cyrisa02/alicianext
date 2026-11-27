@@ -69,10 +69,10 @@ const services = [
   },
   {
     icon: <ComputerDesktopIcon />,
-    title: "Sites & SEO Local",
+    title: "Sites Web & SEO Local",
     description:
-      "Création de sites vitrines, e-commerce et référencement local.",
-    href: "/sites-seo-local",
+      "Une vitrine visible sur Google à Soissons pour attirer des appels et demandes de devis. Site vitrine clé en main dès 450 € TTC.",
+    href: "/sites-web-seo-local",
   },
   {
     icon: <LightBulbIcon />,

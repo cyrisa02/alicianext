@@ -24,23 +24,31 @@ const HeroSection: React.FC = () => {
           </span>
         </div>
 
-        {/* Titre Principal H1 axé sur la promesse de gain de temps et de croissance */}
+        {/* Titre Principal H1 orienté SEO local + gain de temps & clients */}
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6 animate-fade-in-up animation-delay-200">
-          Gagnez 5 à 10h par semaine sur votre administratif grâce à l'
+          IA &amp; Sites Web à Soissons :{" "}
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#6366F1] to-[#00FFB3]">
-            Intelligence Artificielle
+            gagnez des clients et du temps
           </span>
         </h1>
 
-        {/* Sous-titre explicite orienté TPE, PME et Artisans */}
-        <p className="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 mb-10 animate-fade-in-up animation-delay-400 leading-relaxed">
-          Agence de conseil, formation et intégration d'outils IA sur-mesure à
-          Soissons. Automatisez vos devis, sécurisez vos données et attirez plus
-          de clients locaux sans complexité technique.
+        {/* Sous-titre clair : création de site web + IA + territoire */}
+        <p className="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 mb-8 animate-fade-in-up animation-delay-400 leading-relaxed">
+          Création de sites web, automatisation de vos devis et formation IA à
+          Soissons (et 60 km). Attirez plus de prospects locaux et réduisez
+          votre administratif sans jargon technique.
+        </p>
+
+        {/* Repère direct sous les boutons (à placer juste après ta <div ...> des boutons CTA) */}
+        <p className="mt-4 text-sm text-gray-300 animate-fade-in-up animation-delay-700">
+          Site web vitrine dès <strong className="text-white">450 € TTC</strong>{" "}
+          •{" "}
+          <span className="text-[#00FFB3]">Diagnostic IA gratuit (20 min)</span>
         </p>
 
         {/* Boutons d'appel à l'action (CTA) */}
-        <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:space-x-4 animate-fade-in-up animation-delay-600">
+
+        <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:space-x-4 mt-6 animate-fade-in-up animation-delay-600">
           <a
             href="https://cal.com/cyril-gourdon/diagnostic-ia-gratuit"
             // Remplace par ton lien Cal.com réel

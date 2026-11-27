@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Création de sites vitrines professionnels, e-commerce et référencement SEO local. Solutions performantes et souveraines à Soissons, dans l'Aisne, l'Oise, la Marne et la Seine-et-Marne (77).",
+    "Création de sites web vitrines professionnels, e-commerce et référencement SEO local. Solutions performantes et souveraines à Soissons, dans l'Aisne, l'Oise, la Marne et la Seine-et-Marne (77).",
   keywords: [
     "création de site web",
     "site vitrine professionnel",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Création de Sites & SEO Local | AlicIA-GPT",
     description:
-      "Création de sites vitrines, e-commerce et référencement local. Boostez votre visibilité à Soissons, Aisne, Oise, Marne et nord 77.",
+      "Création de sites web vitrines, e-commerce et référencement local. Boostez votre visibilité à Soissons, Aisne, Oise, Marne et nord 77.",
     type: "website",
     locale: "fr_FR",
     siteName: "AlicIA-GPT",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Création de Sites & SEO Local | AlicIA-GPT",
     description:
-      "Création de sites vitrines, e-commerce et référencement local. Boostez votre visibilité à Soissons, Aisne, Oise, Marne et nord 77.",
+      "Création de sites web vitrines, e-commerce et référencement local. Boostez votre visibilité à Soissons, Aisne, Oise, Marne et nord 77.",
   },
 };
 
@@ -76,7 +76,7 @@ const SitesSeoLocalPage = () => {
       areaServed: ["Aisne", "Marne", "Oise", "Seine-et-Marne"],
     },
     description:
-      "Création de sites internet rapides, optimisés SEO local et Google My Business pour artisans, commerçants et PME.",
+      "Création de sites web internet rapides, optimisés SEO local et Google My Business pour artisans, commerçants et PME.",
   };
 
   return (

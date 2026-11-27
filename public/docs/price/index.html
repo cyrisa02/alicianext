@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grille Tarifaire - Agence</title>
+    <style>
+      :root {
+        --bg-body: #0b0f19;
+        --bg-card: #121826;
+        --border-card: #2a3446;
+        --text-main: #ffffff;
+        --text-muted: #8b949e;
+        --accent-green: #2ea043;
+        --accent-blue: #58a6ff;
+        --accent-purple: #bc8cff;
+        --accent-neon: #00ff88;
+        --alert-bg: #3d1a1a;
+        --alert-border: #ff4444;
+        --alert-text: #ff9999;
+      }
+
+      body {
+        background-color: var(--bg-body);
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text-main);
+        margin: 0;
+        padding: 40px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+      }
+
+      /* Conteneurs de sections */
+      .section-container {
+        width: 100%;
+        max-width: 1100px;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin-bottom: 40px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* Grille de cartes */
+      .pricing-grid {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .card {
+        background-color: var(--bg-card);
+        border: 1px solid var(--border-card);
+        border-radius: 12px;
+        padding: 30px;
+        width: 100%;
+        max-width: 450px; /* Ajusté pour les cartes plus larges */
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        transition:
+          transform 0.2s,
+          border-color 0.2s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: var(--accent-blue);
+      }
+
+      /* Badges */
+      .badge {
+        position: absolute;
+        top: -12px;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: bold;
+        text-transform: uppercase;
+      }
+
+      .badge-right {
+        right: 20px;
+      }
+
+      .badge-left {
+        left: 20px;
+      }
+
+      .badge-green {
+        background-color: var(--accent-green);
+        color: #fff;
+      }
+      .badge-blue {
+        background-color: var(--accent-blue);
+        color: #0b0f19;
+      }
+      .badge-purple {
+        background-color: var(--accent-purple);
+        color: #0b0f19;
+      }
+      .badge-neon {
+        background-color: var(--accent-neon);
+        color: #0b0f19;
+      }
+
+      /* Typographie des cartes */
+      .category {
+        font-size: 0.8rem;
+        color: var(--accent-blue);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+
+      .category.green {
+        color: var(--accent-green);
+      }
+      .category.purple {
+        color: var(--accent-purple);
+      }
+
+      .title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 0 15px 0;
+        line-height: 1.2;
+      }
+
+      .price {
+        font-size: 2rem;
+        font-weight: 800;
+        margin-bottom: 5px;
+        display: flex;
+        align-items: baseline;
+        gap: 5px;
+      }
+
+      .price span {
+        font-size: 1rem;
+        font-weight: 400;
+        color: var(--text-muted);
+      }
+
+      .subprice {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-bottom: 20px;
+      }
+
+      .description {
+        font-size: 0.9rem;
+        color: #c9d1d9;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        flex-grow: 1;
+      }
+
+      .footer-note {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-bottom: 20px;
+        border-top: 1px solid var(--border-card);
+        padding-top: 15px;
+      }
+
+      .btn {
+        background-color: transparent;
+        color: var(--accent-blue);
+        border: 1px solid var(--accent-blue);
+        padding: 12px;
+        border-radius: 6px;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background 0.2s;
+        cursor: pointer;
+      }
+
+      .btn:hover {
+        background-color: rgba(88, 166, 255, 0.1);
+      }
+
+      .btn-neon {
+        background-color: var(--accent-neon);
+        color: #0b0f19;
+        border: none;
+      }
+
+      .btn-neon:hover {
+        background-color: #00cc6a;
+      }
+
+      /* Encadré d'alerte pour les incohérences */
+      .alert-box {
+        background-color: var(--alert-bg);
+        border-left: 4px solid var(--alert-border);
+        color: var(--alert-text);
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 4px;
+        font-size: 0.85rem;
+      }
+
+      .alert-box strong {
+        color: #fff;
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .pricing-grid {
+          flex-direction: column;
+          align-items: center;
+        }
+        .card {
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- SECTION 1 : FORMATIONS -->
+    <div class="section-container">
+      <h2 class="section-title">Des tarifs transparents et finançables</h2>
+      <p class="section-subtitle">
+        Toutes nos sessions de formation en présentiel (dans vos locaux ou à
+        Soissons) ou en visioconférence sont éligibles aux prises en charge de
+        formation professionnelle (**OPCO**, **FAFCEA** pour les artisans).
+      </p>
+
+      <div class="pricing-grid">
+        <!-- Carte 1 -->
+        <div class="card">
+          <div class="category green">Essentiel Équipe</div>
+          <h3 class="title">Formation IA Base (1 Jour)</h3>
+          <div class="price">
+            450 € <span>HT / équipe (jusqu'à 5 pers.)</span>
+          </div>
+          <div class="description">
+            Initiation complète aux IA génératives, bonnes pratiques de
+            prompting et cas d'usage transverses.
+          </div>
+          <div class="footer-note">✓ Présentiel ou Visio au choix</div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="card" style="border-color: var(--accent-blue)">
+          <div class="badge badge-purple badge-right">Le plus complet</div>
+          <div class="category">Immersion Métier</div>
+          <h3 class="title">Formation Métier & Pratique (2-3 Jours)</h3>
+          <div class="price">
+            800 € <span>HT / équipe (jusqu'à 5 pers.)</span>
+          </div>
+          <div class="description">
+            Ateliers pratiques poussés, intégration des processus propres à
+            votre secteur et exercices sur-mesure.
+          </div>
+          <div class="footer-note">
+            ✓ Éligible prise en charge OPCO / FAFCEA
+          </div>
+        </div>
+      </div>
+      <p
+        style="
+          text-align: center;
+          font-size: 0.8rem;
+          color: var(--text-muted);
+          margin-top: 20px;
+        "
+      >
+        💡 Première heure satisfait ou remboursé — Interventions rigoureuses
+        dans l'Aisne, la Marne, l'Oise et la Seine-et-Marne.
+      </p>
+    </div>
+
+    <!-- SECTION 2 : SITES WEB & MAINTENANCE (Mix des images 2 et 3) -->
+    <div class="section-container">
+      <h2 class="section-title">Visibilité & Web</h2>
+      <p class="section-subtitle">
+        Des formules pour lancer votre activité et la maintenir dans le temps.
+      </p>
+
+      <!-- ALERTE INCOHÉRENCE -->
+      <div class="alert-box">
+        <strong>🚨 INCOHÉRENCE DÉTECTÉE :</strong> Le prix du "Site Vitrine" est
+        de <strong>450 € HT</strong> sur l'image 2, mais de
+        <strong>450 € TTC (375 € HT)</strong> sur l'image 3. De plus, les noms
+        "Clé en Main" et "Pro" se ressemblent. À harmoniser !
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Carte 1 (Image 2) -->
+        <div class="card">
+          <div class="category green">Offre Starter</div>
+          <h3 class="title">Site Vitrine Clé en Main</h3>
+          <div class="price">450 € <span>HT</span></div>
+          <div class="description">
+            Nom de domaine, hébergement 1 an, design sur-mesure, intégration SEO
+            local, formulaire de contact et formation de prise en main.
+          </div>
+          <div class="footer-note">✓ Tout compris, sans abonnement caché</div>
+        </div>
+
+        <!-- Carte 2 (Image 3) -->
+        <div class="card" style="border-color: var(--accent-green)">
+          <div class="badge badge-neon badge-right">Offre Phare</div>
+          <div class="category green">Visibilité & Crédibilité</div>
+          <h3 class="title">Site Web Vitrine Pro</h3>
+          <div class="price">450 € <span>TTC</span></div>
+          <div class="subprice">(375 € HT)</div>
+          <div class="description">
+            Lancez votre activité avec une vitrine rapide et moderne, conçue
+            pour être trouvée localement (Google & IA). Hébergement et domaine
+            offerts la 1ère année. Besoin de plus de votre messagerie pro et de
+            vos sécurités ? Ajoutez 1 à 2h à la séance.
+          </div>
+          <div class="footer-note">✓ Livré en 7 jours • Conforme RGPD</div>
+          <a href="#" class="btn btn-neon" style="margin-top: auto"
+            >Voir le détail du forfait 450 € →</a
+          >
+        </div>
+
+        <!-- Carte 3 (Image 2 - Maintenance) -->
+        <div class="card">
+          <div class="category" style="color: var(--accent-purple)">
+            Visibilité Continue
+          </div>
+          <h3 class="title">Formule « Visibilité Locale »</h3>
+          <div class="price">150 € <span>HT / mois</span></div>
+          <div class="description">
+            Maintenance technique, optimisation SEO continue, gestion active de
+            votre fiche Google Business et 1 heure de support dédiée par mois.
+          </div>
+          <div class="footer-note">✓ Croissance régulière de votre trafic</div>
+        </div>
+      </div>
+      <p
+        style="
+          text-align: center;
+          font-size: 0.8rem;
+          color: var(--text-muted);
+          margin-top: 20px;
+        "
+      >
+        💡 Première semaine satisfait ou remboursé — Accompagnement de proximité
+        dans l'Aisne, la Marne, l'Oise et la Seine-et-Marne.
+      </p>
+    </div>
+
+    <!-- SECTION 3 : ACCOMPAGNEMENT (Mix des images 3, 4 et 5) -->
+    <div class="section-container">
+      <h2 class="section-title">Des formules simples et accessibles</h2>
+      <p class="section-subtitle">
+        Tarifs adaptés aux étudiants, ateliers de proximité et accompagnement
+        régulier pour progresser sans se ruiner.
+      </p>
+
+      <!-- ALERTE INCOHÉRENCE -->
+      <div class="alert-box">
+        <strong>🚨 INCOHÉRENCES DÉTECTÉES :</strong>
+        <ul style="margin: 5px 0 0 0; padding-left: 20px">
+          <li>
+            <strong>Prix horaire :</strong> L'image 3 affiche "À la Séance" à
+            <strong>40 € HT/h</strong>. Les images 4 et 5 affichent
+            <strong>30 € HT/h</strong>. Est-ce une différence Pro vs Particulier
+            ?
+          </li>
+          <li>
+            <strong>Calculs :</strong> Image 4 : 80€ / 3h = 26,66€/h (indiqué
+            26,60€). Image 5 : 80€ / 3h = 26,66€/h (indiqué 27€). Il faut
+            arrondir à 26,67 € ou ajuster le forfait.
+          </li>
+        </ul>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Carte 1 (Images 4 & 5) -->
+        <div class="card">
+          <div class="category green">Libre</div>
+          <h3 class="title">À la Séance</h3>
+          <div class="price">30 € <span>HT / heure</span></div>
+          <div class="description">
+            Aide ciblée sur un projet, configuration de logiciels ou prise en
+            main d'outils de révision sans engagement. Aide à domicile ou en
+            visio selon vos besoins.
+          </div>
+          <div class="footer-note">✓ Paiement au temps passé / au besoin</div>
+        </div>
+
+        <!-- Carte 2 (Image 4) -->
+        <div class="card">
+          <div class="badge badge-purple badge-right">Populaire</div>
+          <div class="category" style="color: var(--accent-purple)">
+            Suivi Mensuel
+          </div>
+          <h3 class="title">Formule « Réussite »</h3>
+          <div class="price">80 € <span>HT / 3 heures par mois</span></div>
+          <div class="description">
+            Accompagnement régulier (soit 26,60€/h) pour structurer vos travaux
+            et progresser sereinement tout au long du semestre.
+          </div>
+          <div class="footer-note">✓ Régularité et soutien constant</div>
+        </div>
+
+        <!-- Carte 3 (Image 5) -->
+        <div class="card">
+          <div class="badge badge-blue badge-right">Recommandé</div>
+          <div class="category">Sérénité</div>
+          <h3 class="title">Formule « Tranquillité »</h3>
+          <div class="price">80 € <span>HT / 3 heures par mois</span></div>
+          <div class="description">
+            Accompagnement régulier (soit 27€/h) avec priorité d'intervention en
+            cas de besoin urgent. Assistance prioritaire toute l'année.
+          </div>
+          <div class="footer-note">✓ Assistance prioritaire toute l'année</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4 : OFFRE PRO (Image 3 - Démarrage Pro) -->
+    <div class="section-container">
+      <h2 class="section-title">Accompagnement Professionnel</h2>
+
+      <div class="pricing-grid">
+        <div class="card" style="max-width: 600px">
+          <div class="category">Suivi Mensuel</div>
+          <h3 class="title">Formule « Démarrage Pro »</h3>
+          <div class="price">140 € <span>HT / mois</span></div>
+          <div class="subprice">(168 € TTC)</div>
+          <div class="description">
+            4 heures d'accompagnement par mois (soit 35 €/h), priorité
+            d'intervention et 1h offerte au 3e mois. Idéal pour sécuriser et
+            faire évoluer vos outils dans la durée.
+          </div>
+          <div class="footer-note">✓ Tranquillité et support prioritaire</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
