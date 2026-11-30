@@ -275,9 +275,9 @@ const AuditConseilPage = () => {
                   (252 € TTC) • Demi-journée
                 </p>
                 <p className="text-sm text-gray-300 mb-4">
-                  Analyse ciblée de 1 à 2 processus prioritaires (ex : gestion
-                  des devis, tri des factures) avec plan d'action rapide et
-                  chiffrage des gains.
+                  Analyse ciblée de 1 à 2 processus prioritaires (ex : suivi des
+                  demandes clients, circulation des infos entre devis et
+                  chantier) avec plan d'action rapide et chiffrage des gains.
                 </p>
               </div>
               <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
@@ -298,15 +298,16 @@ const AuditConseilPage = () => {
                   Audit Complet & Stratégie
                 </h3>
                 <p className="text-2xl font-extrabold text-white mb-1">
-                  450 €{" "}
+                  380 €{" "}
                   <span className="text-xs font-normal text-gray-400">HT</span>
                 </p>
                 <p className="text-xs text-gray-500 mb-4">
-                  (540 € TTC) • 1 journée
+                  (456 € TTC) • 1 journée
                 </p>
                 <p className="text-sm text-gray-300 mb-4">
-                  Analyse complète de 3 à 5 processus, remise d'une feuille de
-                  route détaillée et présentation des solutions sur-mesure.
+                  Analyse transversale de 3 à 5 processus, feuille de route
+                  stratégique priorisée et présentation des solutions
+                  sur-mesures.
                 </p>
               </div>
               <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
