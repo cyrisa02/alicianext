@@ -31,7 +31,7 @@ const HeroSection: React.FC = () => {
             gagnez des clients et du temps
           </span>
           <p className="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 mb-8 animate-fade-in-up animation-delay-400 leading-relaxed">
-            Artisan - PME/TPE - Commerçant
+            Artisans • Commerçants • Indépendants & Libéraux • TPE/PME
           </p>
         </h1>
 

@@ -225,7 +225,7 @@ export default function AuditExpressPage() {
           <div className="space-y-4">
             {[
               {
-                titre: "Échange ciblé de 45 minutes",
+                titre: "Échange ciblé de 20-30 minutes",
                 desc: "On identifie ensemble LA priorité numéro un à étudier. Pas de blabla, on va droit au processus qui vous pèse.",
               },
               {
