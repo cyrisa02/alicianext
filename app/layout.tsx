@@ -12,14 +12,16 @@ import { buildGlobalSchema } from "@/lib/schema";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.alicia-gpt.com"),
   title: {
-    default: "AlicIA-GPT | Agence & Consultant en Intelligence Artificielle",
+    default: "Consultant IA & Sites Web à Soissons | AlicIA-GPT",
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Expert en Intelligence Artificielle, automatisation et chatbots pour professionnels et particuliers. Accompagnement sur-mesure à Soissons, dans l'Aisne, l'Oise, la Marne et le nord de la Seine-et-Marne (77).",
+    "Création de sites web, automatisation de vos devis et formation IA à Soissons (02). Site vitrine dès 450 € TTC, diagnostic gratuit 20 min.",
   keywords: [
     "consultant IA",
+    "consultant IA Soissons",
     "intelligence artificielle",
     "automatisation des processus",
     "création de chatbot",
@@ -40,6 +42,8 @@ export const metadata: Metadata = {
     "accompagnement IA",
     "refonte de site web",
     "création de site web",
+    "création de site web Soissons",
+    "site vitrine Soissons",
     "Laon",
     "Villers-Cotterêts",
     "Château-Thierry",
@@ -56,18 +60,26 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Cyril Gourdon" }],
   openGraph: {
-    title: "AlicIA-GPT | Agence & Consultant en Intelligence Artificielle",
+    title: "Consultant IA & Sites Web à Soissons | AlicIA-GPT",
     description:
-      "Expert en IA, automatisation et chatbots. Accompagnement sur-mesure à Soissons, Aisne, Oise, Marne et nord Seine-et-Marne 77.",
+      "Création de sites web, automatisation de vos devis et formation IA à Soissons (02). Site vitrine dès 450 € TTC, diagnostic gratuit 20 min.",
+    url: "https://www.alicia-gpt.com",
     type: "website",
     locale: "fr_FR",
     siteName: "AlicIA-GPT",
+    images: [
+      {
+        url: "/images/consultant-ia-soissons.png",
+        alt: "AlicIA-GPT — Consultant IA à Soissons",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AlicIA-GPT | Agence & Consultant en Intelligence Artificielle",
+    title: "Consultant IA & Sites Web à Soissons | AlicIA-GPT",
     description:
-      "Expert en IA, automatisation et chatbots. Accompagnement sur-mesure à Soissons, Aisne, Oise, Marne et nord Seine-et-Marne 77.",
+      "Création de sites web, automatisation de vos devis et formation IA à Soissons (02). Site vitrine dès 450 € TTC, diagnostic gratuit 20 min.",
+    images: ["/images/consultant-ia-soissons.png"],
   },
 };
 

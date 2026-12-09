@@ -163,10 +163,92 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/faq", priority: 0.6, changeFrequency: "monthly" as const },
   ];
 
-  return routes.map(({ route, priority, changeFrequency }) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: new Date(),
-    changeFrequency,
-    priority,
-  }));
+  // 📝 Articles de blog — dossiers content/*.mdx
+  // À chaque nouvel article, ajouter une ligne ici avec sa date de publication.
+  // lastModified = date de modification du fichier .mdx, visible dans l'explorateur.
+  const blogPosts = [
+    {
+      slug: "5-idees-recues-ia-artisans",
+      lastModified: new Date("2026-09-24T10:30:00+02:00"),
+    },
+    {
+      slug: "anythingllm-et-lmstudio",
+      lastModified: new Date("2026-09-29T15:36:00+02:00"),
+    },
+    {
+      slug: "assistant-ia-opportunites-immobilieres",
+      lastModified: new Date("2026-11-03T08:43:00+01:00"),
+    },
+    {
+      slug: "atelier-artisan-ai-posts-reseaux-sociaux",
+      lastModified: new Date("2026-11-25T17:03:00+01:00"),
+    },
+    {
+      slug: "automatisation-ia-guide-tpe",
+      lastModified: new Date("2026-09-24T09:14:00+02:00"),
+    },
+    {
+      slug: "automatisation-quittances-agence-soissons",
+      lastModified: new Date("2026-10-01T11:17:00+02:00"),
+    },
+    {
+      slug: "correction-copie-eleve",
+      lastModified: new Date("2026-10-21T14:52:00+02:00"),
+    },
+    {
+      slug: "generateur-devis-artisan",
+      lastModified: new Date("2026-10-15T10:10:00+02:00"),
+    },
+    {
+      slug: "geo-invisible-chatgpt-pme",
+      lastModified: new Date("2026-11-19T10:56:00+01:00"),
+    },
+    {
+      slug: "j-ai-automatise-les-revisions-de-ma-fille",
+      lastModified: new Date("2026-09-29T07:42:00+02:00"),
+    },
+    {
+      slug: "jarvis-mon-assistant-ia-personnel",
+      lastModified: new Date("2026-09-29T15:59:00+02:00"),
+    },
+    {
+      slug: "memobot-assistant-ia-base-connaissances-pme",
+      lastModified: new Date("2026-11-13T07:57:00+01:00"),
+    },
+    {
+      slug: "scan-facture",
+      lastModified: new Date("2026-10-20T15:07:00+02:00"),
+    },
+    {
+      slug: "site-web-clients-seo-analytics-cro",
+      lastModified: new Date("2026-11-18T15:01:00+01:00"),
+    },
+    {
+      slug: "strava_jarvis",
+      lastModified: new Date("2026-09-29T07:15:00+02:00"),
+    },
+    {
+      slug: "usurpation-identite-facebook-signalement",
+      lastModified: new Date("2026-11-25T17:19:00+01:00"),
+    },
+    {
+      slug: "veille-immobiliere",
+      lastModified: new Date("2026-10-26T15:23:00+01:00"),
+    },
+  ];
+
+  return [
+    ...routes.map(({ route, priority, changeFrequency }) => ({
+      url: `${baseUrl}${route}`,
+      lastModified: new Date(),
+      changeFrequency,
+      priority,
+    })),
+    ...blogPosts.map((post) => ({
+      url: `${baseUrl}/blog/${post.slug}`,
+      lastModified: post.lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
 }
