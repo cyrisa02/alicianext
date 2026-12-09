@@ -1,8 +1,9 @@
 export const company = {
   name: "AlicIA-GPT",
-  legalName: "AlicIA-GPT — Agence IA & Consulting",
+  legalName:
+    "AlicIA-GPT — Activité portée par ESSOR SCIC SARL à capital variable",
   description:
-    "Agence de conseil en intelligence artificielle rayonnant depuis Soissons. Nous accompagnons artisans, TPE et PME dans l'automatisation de leurs tâches administratives, comptables, RH et marketing grâce à des agents IA sur-mesure, déployés localement pour une conformité totale au RGPD.",
+    "AlicIA-GPT — Cyril Gourdon, activité de conseil en intelligence artificielle portée par la coopérative ESSOR (siège : 20 avenue Jean Rostand, 60000 Beauvais), basée à Soissons (02200). Cyril Gourdon accompagne artisans, TPE et PME dans l'automatisation de leurs tâches administratives, comptables, RH et marketing grâce à des agents IA sur-mesure, déployés localement dans le respect du RGPD.",
   url: "https://www.alicia-gpt.com",
   logo: "/images/logo.jpeg",
   images: [
@@ -12,11 +13,29 @@ export const company = {
   ],
   vatID: "FR86827987595",
   taxID: "82798759500028",
+  parentOrganization: {
+    "@type": "Organization",
+    name: "ESSOR SCIC SARL à capital variable",
+    url: "https://cooperative-essor.com",
+    taxID: "82798759500028",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "20 avenue Jean Rostand",
+      addressLocality: "Beauvais",
+      addressRegion: "Hauts-de-France",
+      postalCode: "60000",
+      addressCountry: "FR",
+    },
+  },
   founder: {
     "@type": "Person",
     "@id": "https://www.alicia-gpt.com/#person",
     name: "Cyril Gourdon",
     jobTitle: "Fondateur et Consultant en Intelligence Artificielle",
+    workLocation: {
+      "@type": "Place",
+      name: "Soissons (02200), Aisne",
+    },
     sameAs: [
       "https://www.linkedin.com/in/cyril-gourdon/",
       "https://github.com/cyrisa02",
@@ -47,6 +66,7 @@ export const company = {
     },
   ],
   // Rayonnement commercial = Soissons + zone de prospection
+  // Sur site dans ces villes / départements, en visio partout en France.
   areaServed: [
     { "@type": "City", name: "Soissons" },
     { "@type": "City", name: "Laon" },
@@ -62,11 +82,16 @@ export const company = {
     { "@type": "AdministrativeArea", name: "Oise (60)" },
     { "@type": "AdministrativeArea", name: "Marne (51)" },
     { "@type": "AdministrativeArea", name: "Seine-et-Marne (77)" },
+    // En visio uniquement, partout en France — mis en dernier pour ne pas diluer le SEO local.
+    { "@type": "Country", name: "France" },
   ],
-  priceRange: "150 € à 120 €/mois",
+  priceRange: "€€",
   currenciesAccepted: "EUR",
   paymentAccepted: "Virement, Carte bancaire, Chèque",
-  sameAs: ["https://www.linkedin.com/in/cyril-gourdon/"],
+  sameAs: [
+    "https://www.linkedin.com/in/cyril-gourdon/",
+    "https://cooperative-essor.com",
+  ],
 } as const;
 
 export const ENTITY_IDS = {
