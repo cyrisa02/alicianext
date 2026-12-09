@@ -1,0 +1,56 @@
+# AlicIA-GPT
+
+> Activité de conseil en intelligence artificielle portée par la coopérative ESSOR (siège : 20 avenue Jean Rostand, 60000 Beauvais), basée à Soissons (02200). Cyril Gourdon accompagne artisans, commerçants, indépendants, professions libérales, TPE et PME dans l'automatisation de leurs tâches administratives, comptables, RH et marketing grâce à des agents IA sur-mesure, déployés localement dans le respect du RGPD.
+
+## Contact
+
+- Site : https://www.alicia-gpt.com
+- Email : contact@alicia-gpt.com
+- Téléphone : +33 6 15 60 33 44
+- Horaires : lundi au vendredi, 09:00 – 18:00
+- SIRET ESSOR (siège) : 827 987 595 00028
+- TVA : FR86827987595
+- ESSOR : https://cooperative-essor.com
+
+## Zone d'intervention
+
+- Sur site : Soissons, Laon, Saint-Quentin, Château-Thierry, Reims, Beauvais, Compiègne, Meaux — Aisne (02), Oise (60), Marne (51), nord de la Seine-et-Marne (77).
+- En visio : partout en France.
+
+## Services
+
+- Audit IA et feuille de route : analyse des processus (devis, factures, relances, planning) et plan d'action chiffré.
+- Automatisation et agents IA : devis automatisés, scan de factures, chatbot client, veille concurrentielle, comptabilité, RH, marketing.
+- Formation IA : IA générative pour les équipes, ateliers prompts métier, bonnes pratiques RGPD, 1 à 3 jours.
+- Création de sites web et SEO local : site vitrine clé en main, optimisation SEO local, fiche Google Business.
+- IA locale et souveraine : modèles déployés localement (Ollama, Mistral), sans fuite de données vers les GAFAM, conforme RGPD et IA Act.
+
+## Tarifs indicatifs
+
+- Audit initial : dès 150 €.
+- Audit express (demi-journée) : 210 € HT.
+- Audit complet et stratégie (1 jour) : 450 € HT.
+- Site vitrine clé en main : 450 € TTC, hébergement 1 an inclus.
+- Formule Visibilité locale : 96 € TTC / mois.
+- Formules mensuelles d'automatisation complète : 99 à 120 € / mois.
+- Diagnostic IA gratuit : 20 minutes.
+
+## Pages principales
+
+- Accueil : https://www.alicia-gpt.com
+- FAQ : https://www.alicia-gpt.com/faq
+- Sites web et SEO local : https://www.alicia-gpt.com/sites-web-seo-local
+- IA locale et souveraine pour PME : https://www.alicia-gpt.com/ia-locale-souveraine-pme
+- Agence IA Aisne : https://www.alicia-gpt.com/agence-ia-aisne
+- Agence IA Reims / Marne : https://www.alicia-gpt.com/agence-ia-reims-marne
+- Consultant IA Oise : https://www.alicia-gpt.com/consultant-ia-oise
+- Consultant IA Seine-et-Marne : https://www.alicia-gpt.com/consultant-ia-seine-et-marne
+- Site web à 450 € TTC : https://www.alicia-gpt.com/offres/site-web-450
+- Audit et conseil : https://www.alicia-gpt.com/audit-conseil
+- Formations : https://www.alicia-gpt.com/formations
+- Blog : https://www.alicia-gpt.com/blog
+- Mentions légales : https://www.alicia-gpt.com/mentions-legales
+
+## À propos
+
+Cyril Gourdon, fondateur et consultant en intelligence artificielle, 25 ans d'expérience industrielle (pilotage de production, SAV, déploiement d'ERP) et 10 ans en tant qu'artisan gérant. Activité exercée dans le cadre d'un Contrat d'Appui au Projet d'Entreprise (CAPE), loi n° 2003-721 du 1er août 2003, dont ESSOR assure la gestion.

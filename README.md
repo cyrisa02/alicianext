@@ -1,4 +1,4 @@
-Le fichier des données JSON-LD est dans data/compagny.ts
+Le fichier des données JSON-LD est dans data/compagny.ts et dans shema.ts dans lib et ajouter un fichier public/llms.txt.
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 

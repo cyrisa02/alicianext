@@ -19,6 +19,7 @@ export function buildGlobalSchema() {
         image: company.images.map((img) => `${company.url}${img}`),
         vatID: company.vatID,
         taxID: company.taxID,
+        parentOrganization: company.parentOrganization,
         email: company.email,
         telephone: company.telephone,
         priceRange: company.priceRange,
