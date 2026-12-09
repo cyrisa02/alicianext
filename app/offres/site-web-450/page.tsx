@@ -32,12 +32,10 @@ export const metadata: Metadata = {
     "libéraux",
     "commerçant",
     "artisan",
-
     "Soissons",
     "IA",
     "chatbot",
     "voicebot",
-
     "agents IA",
     "accompagnement IA",
     "refonte de site web",

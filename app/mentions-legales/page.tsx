@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Mentions légales du site AlicIA-GPT, agence de conseil en intelligence artificielle. Informations sur l'éditeur, l'hébergeur, la propriété intellectuelle et le traitement des données à Soissons.",
+    "Mentions légales du site AlicIA-GPT, activité de conseil en intelligence artificielle portée par la coopérative ESSOR. Informations sur l'éditeur, l'hébergeur, la propriété intellectuelle et le traitement des données. Interventions depuis Soissons.",
   keywords: [
     "mentions légales",
     "éditeur du site",
@@ -17,10 +17,11 @@ export const metadata: Metadata = {
     "protection des données",
     "CNIL",
     "droit applicable",
-    "tribunal compétent Soissons",
+    "tribunal compétent Beauvais",
     "SIRET",
     "TVA intracommunautaire",
     "AlicIA-GPT",
+    "ESSOR",
     "consultant IA Soissons",
     "agence IA Aisne",
   ],
@@ -56,26 +57,44 @@ const MentionsLegalesPage = () => {
               1. Éditeur du site
             </h2>
             <p>
-              <strong>Nom de l'entreprise :</strong> AlicIA-GPT — Agence IA &
-              Consulting
+              <strong>Éditeur :</strong> ESSOR SCIC SARL à capital variable —
+              capital social 10 000 € — RCS Beauvais 827 987 595
               <br />
-              <strong>Forme juridique :</strong>L'activité de Cyril GOURDON est
-              régie par les dispositions du Contrat d'Appui au Projet
-              d'Entreprise – loi n° 2003-721 du 1er août 2003- dont ESSOR assure
-              la gestion.
+              <strong>Activité :</strong> AlicIA-GPT — Agence IA &amp;
+              Consulting, activité de Cyril Gourdon
               <br />
-              <strong>SIRET :</strong> 827 987 595 00028
+              <strong>Forme juridique :</strong> L&apos;activité de Cyril
+              Gourdon est exercée dans le cadre d&apos;un Contrat d&apos;Appui
+              au Projet d&apos;Entreprise (CAPE), en application de la loi n°
+              2003-721 du 1er août 2003, dont ESSOR assure la gestion.
               <br />
-              <strong>TVA intracommunautaire : FR86827987595</strong>
+              <strong>SIRET ESSOR (siège) :</strong> 827 987 595 00028
               <br />
-              <strong>Siège social :</strong> 20 avenue Jean ROSTAND 60000
-              BEAUVAIS, France
+              <strong>TVA intracommunautaire ESSOR :</strong> FR86827987595
+              <br />
+              <strong>Siège social :</strong> 20 avenue Jean Rostand, 60000
+              Beauvais, France
+              <br />
+              <strong>Base d&apos;intervention :</strong> Cyril Gourdon est basé
+              à Soissons (02200) et intervient sur site ou en visio dans
+              l&apos;Aisne (02), l&apos;Oise (60), la Marne (51) et le nord de
+              la Seine-et-Marne (77).
               <br />
               <strong>Téléphone :</strong> +33 6 15 60 33 44
               <br />
               <strong>Email :</strong> contact@alicia-gpt.com
               <br />
               <strong>Directeur de la publication :</strong> Cyril Gourdon
+              <br />
+              <strong>Site ESSOR :</strong>{" "}
+              <a
+                href="https://cooperative-essor.com"
+                className="text-blue-400 hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                https://cooperative-essor.com
+              </a>
             </p>
           </section>
           {/* Hébergement */}
@@ -102,6 +121,13 @@ const MentionsLegalesPage = () => {
                 https://vercel.com
               </a>
             </p>
+            <br />
+            <p>
+              Cet hébergement concerne le site vitrine. Il est distinct des
+              solutions IA mises en place pour les clients, qui privilégient un
+              déploiement local (Ollama / Mistral), afin que leurs données
+              métier ne quittent pas leur périmètre.
+            </p>
           </section>
           {/* Propriété intellectuelle */}
           <section>
@@ -111,15 +137,16 @@ const MentionsLegalesPage = () => {
             <p>
               Tous les contenus présents sur ce site (textes, images, logos,
               graphismes, vidéos, outils IA, code source, etc.) sont la
-              propriété exclusive de AlicIA-GPT ou font l'objet d'une licence
-              d'utilisation.
+              propriété exclusive d&apos;ESSOR, pour l&apos;activité AlicIA-GPT
+              de Cyril Gourdon, ou font l&apos;objet d&apos;une licence
+              d&apos;utilisation.
             </p>
             <br />
             <p>
               Toute reproduction, représentation, modification, publication,
               adaptation totale ou partielle des éléments du site, quel que soit
-              le moyen ou le procédé utilisé, est interdite sans l'autorisation
-              écrite préalable de l'éditeur.
+              le moyen ou le procédé utilisé, est interdite sans
+              l&apos;autorisation écrite préalable de l&apos;éditeur.
             </p>
           </section>
           {/* Données personnelles & RGPD */}
@@ -128,10 +155,16 @@ const MentionsLegalesPage = () => {
               4. Données personnelles (RGPD)
             </h2>
             <p>
+              Responsable du traitement : ESSOR, pour l&apos;activité AlicIA-GPT
+              de Cyril Gourdon.
+            </p>
+            <br />
+            <p>
               Conformément au Règlement Général sur la Protection des Données
-              (RGPD) et à la loi Informatique et Libertés, vous disposez d'un
-              droit d'accès, de rectification, d'effacement, de portabilité et
-              d'opposition concernant vos données personnelles.
+              (RGPD) et à la loi Informatique et Libertés, vous disposez
+              d&apos;un droit d&apos;accès, de rectification, d&apos;effacement,
+              de portabilité et d&apos;opposition concernant vos données
+              personnelles.
             </p>
             <br />
             <p>Ces données sont collectées uniquement pour :</p>
@@ -139,19 +172,22 @@ const MentionsLegalesPage = () => {
               <li>Répondre à vos demandes via le formulaire de contact</li>
               <li>Vous envoyer des informations si vous y avez consenti</li>
               <li>
-                Améliorer l'expérience utilisateur via des outils anonymisés
+                Améliorer l&apos;expérience utilisateur via des outils
+                anonymisés
               </li>
             </ul>
             <br />
             <p>
-              Aucune donnée n'est revendue à des tiers. Vos données sont
-              stockées sur des serveurs situés en France ou dans l'Union
-              Européenne.
+              Aucune donnée n&apos;est revendue à des tiers. Les données
+              transmises via ce site (formulaire de contact, chatbot) peuvent
+              être traitées par nos prestataires techniques, dont
+              l&apos;hébergeur Vercel Inc. (États-Unis), dans le respect du
+              RGPD.
             </p>
             <br />
             <p>
               Pour exercer vos droits, contactez-nous à :{" "}
-              <span className="text-white">contact@alicia-gpt.fr</span>
+              <span className="text-white">contact@alicia-gpt.com</span>
             </p>
           </section>
           {/* Cookies */}
@@ -160,14 +196,18 @@ const MentionsLegalesPage = () => {
               5. Cookies
             </h2>
             <p>
-              Ce site n'utilise pas de cookies à des fins statistiques
-              anonymisées ni fonctionnelles (préférences utilisateur).
+              Ce site utilise uniquement des cookies strictement nécessaires à
+              son fonctionnement et à la mémorisation de votre choix de
+              consentement (bandeau cookies). Aucun cookie publicitaire
+              n&apos;est déposé.
             </p>
             <br />
             <p>
-              Vous pouvez refuser ces cookies à tout moment via le bandeau de
-              consentement ou en configurant votre navigateur. Cela n'empêchera
-              pas le bon fonctionnement du site.
+              Les cookies non essentiels, notamment ceux liés au chatbot ou à la
+              mesure d&apos;audience, ne sont déposés qu&apos;après votre
+              consentement. Vous pouvez retirer ce consentement à tout moment
+              via le bandeau de consentement ou en configurant votre navigateur.
+              Cela n&apos;empêchera pas le bon fonctionnement du site.
             </p>
           </section>
           {/* Responsabilité */}
@@ -176,19 +216,21 @@ const MentionsLegalesPage = () => {
               6. Limitation de responsabilité
             </h2>
             <p>
-              AlicIA-GPT s'efforce de fournir des informations fiables, mais ne
-              peut garantir l'exactitude, la complétude ou l'actualité des
-              contenus.
+              L&apos;éditeur s&apos;efforce de fournir des informations fiables,
+              mais ne peut garantir l&apos;exactitude, la complétude ou
+              l&apos;actualité des contenus.
             </p>
             <br />
             <p>
-              L'utilisation des outils, conseils ou documents mis à disposition
-              sur ce site se fait sous la seule responsabilité de l'utilisateur.
+              L&apos;utilisation des outils, conseils ou documents mis à
+              disposition sur ce site se fait sous la seule responsabilité de
+              l&apos;utilisateur.
             </p>
             <br />
             <p>
-              AlicIA-GPT décline toute responsabilité en cas de préjudice direct
-              ou indirect lié à l'utilisation du site ou des services proposés.
+              L&apos;éditeur décline toute responsabilité en cas de préjudice
+              direct ou indirect lié à l&apos;utilisation du site ou des
+              services proposés.
             </p>
           </section>
           {/* Loi applicable */}
@@ -198,9 +240,10 @@ const MentionsLegalesPage = () => {
             </h2>
             <p>
               Les présentes mentions légales sont régies par la loi française.
-              En cas de litige, les parties s'engagent à rechercher une solution
-              amiable avant toute action judiciaire. À défaut, les tribunaux de
-              Soissons (Aisne) seront seuls compétents.
+              En cas de litige, les parties s&apos;engagent à rechercher une
+              solution amiable avant toute action judiciaire. À défaut, les
+              tribunaux de Beauvais, dans le ressort du siège social de
+              l&apos;éditeur, seront seuls compétents.
             </p>
           </section>
         </div>

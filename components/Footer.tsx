@@ -17,12 +17,14 @@ const Footer: React.FC = () => {
               Alic<span className="text-[#6366F1]">IA</span>-GPT
             </Link>
             <p className="text-gray-400 text-sm mb-4">
-              Agence de consulting en Intelligence Artificielle à Soissons. Nous
-              accompagnons les entreprises locales dans leur transformation
-              digitale.
+              Activité de conseil en Intelligence Artificielle portée par Cyril
+              Gourdon, entrepreneur-salarié de la coopérative ESSOR. Basé à
+              Soissons, il accompagne les entreprises locales dans leur
+              transformation digitale.
             </p>
             <div className="space-y-2 text-sm text-gray-400">
-              <p>📍 02200 Soissons</p>
+              <p>Siège ESSOR : 20 avenue Jean Rostand, 60000 Beauvais</p>
+              <p>Interventions depuis Soissons (02200)</p>
               <p>
                 📞{" "}
                 <a
@@ -42,7 +44,21 @@ const Footer: React.FC = () => {
                 </a>
               </p>
               <p>
-                <strong>SIRET : </strong> 827 987 595 00028
+                <strong>SIRET ESSOR : </strong> 827 987 595 00028
+              </p>
+              <p>
+                <strong>TVA : </strong> FR86827987595
+              </p>
+              <p>Lun. – Ven. : 09:00 – 18:00</p>
+              <p>
+                <a
+                  href="https://cooperative-essor.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Coopérative ESSOR
+                </a>
               </p>
             </div>
           </div>
@@ -224,8 +240,8 @@ const Footer: React.FC = () => {
               © {new Date().getFullYear()} AlicIA-GPT. Tous droits réservés.
             </p>
             <p className="text-sm text-gray-500">
-              Basé à Soissons • Aisne (02) • Oise (60) • Marne (51) •
-              Seine-et-Marne (77)
+              Basé à Soissons • Siège ESSOR à Beauvais • Aisne (02) • Oise (60)
+              • Marne (51) • Seine-et-Marne (77)
             </p>
           </div>
         </div>
