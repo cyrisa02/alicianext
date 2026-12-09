@@ -4,71 +4,39 @@ import ContactCTAButton from "../../../components/ContactCTAButton";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  // Le template "%s | AlicIA-GPT" du layout est appliqué à ce titre :
+  // ne pas remettre "| AlicIA-GPT" ici, sinon il apparaît deux fois.
   title: {
-    default:
-      "Site Web Vitrine à 450 € TTC : votre présence locale en 7 jours | AlicIA-GPT",
+    default: "Site Web Vitrine 450 € TTC à Soissons",
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Un site web rapide, optimisé pour être recommandé localement (SEO et assistants IA), conforme RGPD, pour 450 €. Création + 1ʳᵉ année d'hébergement incluse pour artisans et TPE de l'Aisne, Marne, Oise et Seine-et-Marne.",
-  keywords: [
-    "Site web dès 450 euros",
-    "création site internet TPE",
-    "site vitrine pas cher",
-    "site web recommandé par IA",
-    "site internet conforme RGPD",
-    "webmaster Soissons",
-    "agence web Aisne",
-    "site internet Reims",
-    "AlicIA-GPT",
-    "consultant IA",
-    "intelligence artificielle",
-    "automatisation des processus",
-    "création de chatbot",
-    "TPE",
-    "PME",
-    "Indépendant",
-    "entrepreneur",
-    "libéraux",
-    "commerçant",
-    "artisan",
-    "Soissons",
-    "IA",
-    "chatbot",
-    "voicebot",
-    "agents IA",
-    "accompagnement IA",
-    "refonte de site web",
-    "création de site web",
-    "Laon",
-    "Villers-Cotterêts",
-    "Château-Thierry",
-    "Chauny",
-    "Meaux",
-    "Compiègne",
-    "Fismes",
-    "Reims",
-    "Aisne",
-    "Oise",
-    "Marne",
-    "Seine-et-Marne",
-    "audit IA entreprise",
-  ],
+    "Site vitrine pour artisans et TPE à Soissons, livré en 7 jours pour 450 € TTC. Hébergement 1ʳᵉ année inclus, conforme RGPD.",
+  alternates: {
+    canonical: "/offres/site-web-450",
+  },
   authors: [{ name: "Cyril Gourdon" }],
   openGraph: {
-    title:
-      "Site Web Vitrine à 450 € TTC : votre présence locale en 7 jours | AlicIA-GPT",
+    title: "Site Web Vitrine 450 € TTC à Soissons | AlicIA-GPT",
     description:
       "Votre site web pro, rapide et optimisé pour les recommandations locales, livré en 7 jours pour 450 €. Hébergement 1ʳᵉ année inclus.",
+    url: "https://www.alicia-gpt.com/offres/site-web-450",
     type: "website",
     locale: "fr_FR",
     siteName: "AlicIA-GPT",
+    images: [
+      {
+        url: "/images/site-web-450.jpg",
+        alt: "Site web vitrine moderne sur mobile et ordinateur pour artisan local",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Site Web Vitrine à 450 € TTC | AlicIA-GPT",
+    title: "Site Web Vitrine 450 € TTC à Soissons | AlicIA-GPT",
     description:
       "Un site web pro, rapide et optimisé pour les recommandations locales, pour 450 €. Livré en 7 jours.",
+    images: ["/images/site-web-450.jpg"],
   },
 };
 
@@ -81,16 +49,29 @@ const serviceData = {
     "Site web vitrine clé en main pour artisans et commerçants. Design moderne, optimisé pour le référencement local et les recommandations par assistants IA, conforme RGPD. Délai de 7 jours après réception des éléments.",
   serviceType: "Création de site web",
   provider: {
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
+    "@id": "https://www.alicia-gpt.com/#organization",
     name: "AlicIA-GPT",
+    url: "https://www.alicia-gpt.com",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Soissons",
-      postalCode: "02200",
+      streetAddress: "20 avenue Jean Rostand",
+      addressLocality: "Beauvais",
+      postalCode: "60000",
       addressCountry: "FR",
     },
   },
-  areaServed: ["Aisne", "Marne", "Oise", "Seine-et-Marne"],
+  areaServed: [
+    { "@type": "City", name: "Soissons" },
+    { "@type": "City", name: "Laon" },
+    { "@type": "City", name: "Reims" },
+    { "@type": "City", name: "Compiègne" },
+    { "@type": "City", name: "Meaux" },
+    { "@type": "AdministrativeArea", name: "Aisne" },
+    { "@type": "AdministrativeArea", name: "Oise" },
+    { "@type": "AdministrativeArea", name: "Marne" },
+    { "@type": "AdministrativeArea", name: "Seine-et-Marne" },
+  ],
   offers: {
     "@type": "Offer",
     price: "450",
@@ -122,14 +103,8 @@ export default function SiteWeb450Page() {
               </Link>
             </li>
             <li>›</li>
-            <li>
-              <Link
-                href="/offres"
-                className="hover:text-[#00FFB3] transition-colors"
-              >
-                Offres
-              </Link>
-            </li>
+            {/* "Offres" n'est pas une page : pas de lien, sinon 404 */}
+            <li className="text-gray-500">Offres</li>
             <li>›</li>
             <li className="text-gray-300">Site Web 450 €</li>
           </ol>
@@ -307,12 +282,12 @@ export default function SiteWeb450Page() {
               {
                 titre: "Pack Sérénité (25 € TTC/mois)",
                 desc: "On héberge, on sécurise, on sauvegarde, on met à jour, et on modifie vos contenus. Vous ne pensez plus à rien.",
-                href: "/offres",
+                href: "/sites-web-seo-local",
               },
               {
-                titre: "Forfait Visibilité Locale (150 € TTC/mois)",
+                titre: "Forfait Visibilité Locale (96 € TTC/mois)",
                 desc: "On gère vos avis Google, on publie vos actualités, et on optimise votre présence pour que vous restiez le premier choix dans votre ville.",
-                href: "/offres",
+                href: "/sites-web-seo-local",
               },
               {
                 titre: "DevisFlow IA",
@@ -455,10 +430,10 @@ export default function SiteWeb450Page() {
             </div>
             <div className="flex-shrink-0">
               <Link
-                href="/offres"
+                href="/offres/audit-express-ia"
                 className="inline-flex items-center justify-center px-6 py-3 bg-transparent border-2 border-[#00FFB3] text-[#00FFB3] font-semibold rounded-lg hover:bg-[#00FFB3]/10 transition-colors text-center h-full"
               >
-                Voir les autres offres
+                Voir l'audit express IA
               </Link>
             </div>
           </div>
