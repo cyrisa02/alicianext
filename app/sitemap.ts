@@ -29,7 +29,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       changeFrequency: "monthly" as const,
     },
-
+    {
+      route: "/blog/comment-gagner-du-temps-administratif-tpe",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      route: "/blog/quel-outil-ia-devis-artisan",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
     {
       route: "/formation-ia-financement-artisans-tpe",
       priority: 0.8,
