@@ -24,7 +24,7 @@ const reasons = [
     icon: <BeakerIcon />,
     title: "Méthodologie Éprouvée",
     description:
-      "Notre processus en 5 étapes garantit une intégration réussie, de l'audit initial à votre autonomie complète.",
+      "Notre processus en 4 étapes garantit une intégration réussie, de l'audit initial à votre autonomie complète.",
   },
   {
     icon: <UserCircleIcon />,

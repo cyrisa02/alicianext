@@ -20,7 +20,8 @@ const HeroSection: React.FC = () => {
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gray-900/80 border border-gray-800 text-sm font-medium text-gray-300 mb-6 animate-fade-in-up">
           <span className="w-2.5 h-2.5 rounded-full bg-[#00FFB3] animate-pulse"></span>
           <span>
-            IA Locale & Souveraine • 100% Conforme RGPD (Aisne, Marne, Oise, 77)
+            IA Locale & Souveraine • Données sensibles maîtrisées (Aisne, Marne,
+            Oise, 77)
           </span>
         </div>
 
