@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ContactCTAButton from "../../components/ContactCTAButton";
 
 export const metadata: Metadata = {
@@ -34,7 +35,11 @@ export const metadata: Metadata = {
     "Hauts-de-France",
   ],
   authors: [{ name: "Cyril Gourdon" }],
+  alternates: {
+    canonical: "https://www.alicia-gpt.com/agence-ia-aisne",
+  },
   openGraph: {
+    url: "https://www.alicia-gpt.com/agence-ia-aisne",
     title: "Agence IA Aisne (02) | AlicIA-GPT",
     description:
       "Votre partenaire IA de proximité dans l'Aisne. Audit, automatisation, formation et solutions souveraines pour TPE, PME et artisans à Soissons, Laon, Saint-Quentin.",
@@ -58,7 +63,7 @@ const AgenceIAAisnePage = () => {
     name: "AlicIA-GPT — Agence IA Aisne",
     description:
       "Agence de consulting en intelligence artificielle basée à Soissons (02). Accompagnement des TPE, PME et artisans de l'Aisne dans leur transformation IA : audit, automatisation, chatbots, formation, souveraineté des données.",
-    url: "https://alicia-gpt.com/agence-ia-aisne",
+    url: "https://www.alicia-gpt.com/agence-ia-aisne",
     telephone: "+33615603344",
     email: "contact@alicia-gpt.com",
     founder: {
@@ -67,9 +72,9 @@ const AgenceIAAisnePage = () => {
     },
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Soissons",
-      addressLocality: "Soissons",
-      postalCode: "02200",
+      streetAddress: "20 avenue Jean Rostand",
+      addressLocality: "Beauvais",
+      postalCode: "60000",
       addressRegion: "Hauts-de-France",
       addressCountry: "FR",
     },
@@ -169,8 +174,8 @@ const AgenceIAAisnePage = () => {
               <strong className="text-[#00FFB3]">
                 en présentiel ou en visio
               </strong>{" "}
-              avec une garantie absolue : vos données restent chez vous,
-              conformes RGPD et IA Act.
+              avec un objectif clair : garder vos données sensibles maîtrisées,
+              dans des solutions conçues pour respecter le RGPD.
             </p>
           </div>
           <div className="bg-gray-900/40 p-6 rounded-xl border border-gray-800 space-y-4">
@@ -192,8 +197,8 @@ const AgenceIAAisnePage = () => {
                   <strong className="text-white">
                     Souveraineté des données
                   </strong>{" "}
-                  : solutions locales (Ollama, Mistral) ou cloud maîtrisé,
-                  aucune fuite vers les GAFAM.
+                  : solutions locales (Ollama, Mistral) ou cloud maîtrisé, pour
+                  limiter les transferts de données sensibles.
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -208,8 +213,8 @@ const AgenceIAAisnePage = () => {
                 <span className="text-[#00FFB3] font-bold">✓</span>
                 <span>
                   <strong className="text-white">Tarifs transparents</strong> :
-                  éligibles OPCO, FAFCEA (artisans) et aides régionales
-                  Hauts-de-France.
+                  diagnostic gratuit, site web pro à 450 € TTC et formations
+                  finançables selon votre statut et l’accord du financeur.
                 </span>
               </li>
             </ul>
@@ -221,7 +226,7 @@ const AgenceIAAisnePage = () => {
           <h2 className="text-2xl font-bold text-white mb-8 text-center">
             Nos prestations pour les entreprises de l'Aisne
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="p-6 bg-gray-900/50 border border-gray-800 rounded-xl">
               <div className="w-10 h-10 rounded-lg bg-[#6366F1]/20 flex items-center justify-center text-[#6366F1] font-bold mb-4">
                 01
@@ -261,6 +266,29 @@ const AgenceIAAisnePage = () => {
                 ou à Soissons.
               </p>
             </div>
+            <div className="p-6 bg-gray-900/50 border border-[#6366F1]/50 rounded-xl">
+              <div className="w-10 h-10 rounded-lg bg-[#6366F1]/20 flex items-center justify-center text-[#6366F1] font-bold mb-4">
+                04
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2">
+                Site web pro en 7 jours*
+              </h3>
+              <p className="text-sm text-gray-400 mb-4">
+                Une vitrine moderne, rapide et optimisée pour être trouvée
+                localement, livrée en 7 jours* pour 450 € TTC, domaine,
+                hébergement de la première année et SSL inclus.
+              </p>
+              <Link
+                href="/offres/site-web-450"
+                className="text-sm font-semibold text-[#00FFB3] hover:underline"
+              >
+                Voir l’offre Site Web 450 € →
+              </Link>
+              <p className="text-xs text-gray-500 mt-3">
+                *Délai dès réception de vos éléments ou après un brief
+                téléphonique de 15 minutes.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -278,8 +306,17 @@ const AgenceIAAisnePage = () => {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
-              { ville: "Soissons", code: "02200", label: "Siège" },
-              { ville: "Laon", code: "02000", label: "Préfecture" },
+              {
+                ville: "Soissons",
+                code: "02200",
+                label: "Base d’intervention",
+              },
+              {
+                ville: "Laon",
+                code: "02000",
+                label: "Consultant IA à Laon",
+                href: "/consultant-ia-laon",
+              },
               {
                 ville: "Saint-Quentin",
                 code: "02100",
@@ -288,7 +325,8 @@ const AgenceIAAisnePage = () => {
               {
                 ville: "Château-Thierry",
                 code: "02400",
-                label: "Sous-préfecture",
+                label: "Consultant IA à Château-Thierry",
+                href: "/consultant-ia-chateau-thierry",
               },
               { ville: "Tergnier", code: "02700", label: "Pôle ferroviaire" },
               { ville: "Chauny", code: "02300", label: "Bassin industriel" },
@@ -298,18 +336,38 @@ const AgenceIAAisnePage = () => {
                 code: "02110",
                 label: "Vermandois",
               },
-            ].map((ville) => (
-              <div
-                key={ville.ville}
-                className="bg-gray-900/60 border border-gray-800 rounded-lg p-4 text-center hover:border-[#00FFB3]/40 transition-colors"
-              >
-                <p className="text-white font-semibold text-sm">
-                  {ville.ville}
-                </p>
-                <p className="text-[#00FFB3] text-xs mt-1">{ville.code}</p>
-                <p className="text-gray-500 text-xs mt-1">{ville.label}</p>
-              </div>
-            ))}
+            ].map((ville) => {
+              const cardClassName =
+                "block bg-gray-900/60 border border-gray-800 rounded-lg p-4 text-center hover:border-[#00FFB3]/40 transition-colors";
+              const cardContent = (
+                <>
+                  <p className="text-white font-semibold text-sm">
+                    {ville.ville}
+                  </p>
+                  <p className="text-[#00FFB3] text-xs mt-1">{ville.code}</p>
+                  <p className="text-gray-500 text-xs mt-1">{ville.label}</p>
+                  {"href" in ville && ville.href ? (
+                    <p className="text-[#00FFB3] text-xs font-semibold mt-2">
+                      Voir la page →
+                    </p>
+                  ) : null}
+                </>
+              );
+
+              return "href" in ville && ville.href ? (
+                <Link
+                  key={ville.ville}
+                  href={ville.href}
+                  className={cardClassName}
+                >
+                  {cardContent}
+                </Link>
+              ) : (
+                <div key={ville.ville} className={cardClassName}>
+                  {cardContent}
+                </div>
+              );
+            })}
           </div>
           <p className="text-center text-xs text-gray-400 italic mt-6">
             Et également : Vervins, Guise, Villers-Cotterêts, Gauchy,
@@ -324,9 +382,9 @@ const AgenceIAAisnePage = () => {
               Des formules claires, adaptées aux TPE et PME de l'Aisne
             </h2>
             <p className="text-gray-400 text-sm">
-              Toutes nos prestations peuvent faire l'objet d'une prise en charge
-              via vos dispositifs de financement (OPCO, FAFCEA pour les
-              artisans, aides Région Hauts-de-France).
+              Les formations peuvent, selon votre statut, faire l’objet d’une
+              demande de prise en charge auprès du FAFCEA ou d’un OPCO, sous
+              réserve d’éligibilité et d’accord préalable du financeur.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -373,7 +431,7 @@ const AgenceIAAisnePage = () => {
                 </p>
               </div>
               <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
-                ✓ Éligible prise en charge OPCO / FAFCEA
+                ✓ Feuille de route chiffrée, sans engagement de mise en place
               </div>
             </div>
           </div>

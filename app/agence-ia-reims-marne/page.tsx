@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Agence de consulting en intelligence artificielle intervenant à Reims, Fismes et dans le Tardenois. Audit, automatisation, chatbots et formation IA pour maisons de champagne, logistique, artisans et TPE de la Marne (51). Solutions souveraines, conformes RGPD et IA Act.",
+    "Agence de consulting en intelligence artificielle intervenant à Reims, Fismes et dans le Tardenois. Audit, automatisation, chatbots et formation IA pour maisons de champagne, logistique, artisans et TPE de la Marne (51). Solutions conçues pour respecter le RGPD et maîtriser vos données.",
   keywords: [
     "agence IA Reims",
     "consultant IA Fismes",
@@ -36,7 +36,11 @@ export const metadata: Metadata = {
     "Grand Est",
   ],
   authors: [{ name: "Cyril Gourdon" }],
+  alternates: {
+    canonical: "https://www.alicia-gpt.com/agence-ia-reims-marne",
+  },
   openGraph: {
+    url: "https://www.alicia-gpt.com/agence-ia-reims-marne",
     title: "Agence IA Reims & Fismes (51) | AlicIA-GPT",
     description:
       "Votre partenaire IA de proximité dans la Marne. Audit, automatisation et formation pour les entreprises de Reims, Fismes et du Tardenois.",
@@ -54,14 +58,14 @@ export const metadata: Metadata = {
 
 const AgenceIAReimsMarnePage = () => {
   // Données structurées JSON-LD pour le SEO Local
-  // ⚠️ NAP cohérent : l'adresse physique reste Soissons (siège réel), seule areaServed change.
+  // Adresse du schéma : siège ESSOR à Beauvais ; interventions depuis Soissons, areaServed dans la Marne.
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "AlicIA-GPT — Agence IA Reims & Fismes",
     description:
-      "Agence de consulting en intelligence artificielle intervenant à Reims, Fismes et dans le Tardenois (Marne, 51). Audit, automatisation, chatbots, formation et solutions souveraines conformes RGPD & IA Act.",
-    url: "https://alicia-gpt.com/agence-ia-reims-marne",
+      "Agence de consulting en intelligence artificielle intervenant à Reims, Fismes et dans le Tardenois (Marne, 51). Audit, automatisation, chatbots, formation et solutions conçues pour respecter le RGPD et maîtriser les données sensibles.",
+    url: "https://www.alicia-gpt.com/agence-ia-reims-marne",
     telephone: "+33615603344",
     email: "contact@alicia-gpt.com",
     founder: {
@@ -70,8 +74,9 @@ const AgenceIAReimsMarnePage = () => {
     },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Soissons",
-      postalCode: "02200",
+      streetAddress: "20 avenue Jean Rostand",
+      addressLocality: "Beauvais",
+      postalCode: "60000",
       addressRegion: "Hauts-de-France",
       addressCountry: "FR",
     },
@@ -151,8 +156,9 @@ const AgenceIAReimsMarnePage = () => {
               <strong className="text-[#00FFB3]">
                 en présentiel ou en visio
               </strong>{" "}
-              avec une garantie absolue : vos données clients, vos tarifs et vos
-              process restent chez vous, conformes RGPD et IA Act.
+              avec un objectif clair : garder vos données clients, vos tarifs et
+              vos process maîtrisés, dans des solutions conçues pour respecter
+              le RGPD.
             </p>
           </div>
           <div className="bg-gray-900/40 p-6 rounded-xl border border-gray-800 space-y-4">
@@ -163,8 +169,10 @@ const AgenceIAReimsMarnePage = () => {
               <li className="flex items-start gap-2">
                 <span className="text-[#00FFB3] font-bold">✓</span>
                 <span>
-                  <strong className="text-white">Ancrage rémois</strong> :
-                  intervention sur site à Reims, Fismes, Ville-en-Tardenois,
+                  <strong className="text-white">
+                    Intervention dans le bassin rémois
+                  </strong>{" "}
+                  : intervention sur site à Reims, Fismes, Ville-en-Tardenois,
                   Courcy, Bezannes, Tinqueux, Bétheny, Aÿ.
                 </span>
               </li>
@@ -174,9 +182,8 @@ const AgenceIAReimsMarnePage = () => {
                   <strong className="text-white">
                     Souveraineté des données
                   </strong>{" "}
-                  : solutions locales (Ollama, Mistral) pour protéger vos
-                  fichiers clients et vos formules, aucune fuite vers le cloud
-                  GAFAM.
+                  : solutions locales (Ollama, Mistral) ou cloud maîtrisé, pour
+                  limiter les transferts de données sensibles.
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -191,7 +198,8 @@ const AgenceIAReimsMarnePage = () => {
                 <span className="text-[#00FFB3] font-bold">✓</span>
                 <span>
                   <strong className="text-white">Tarifs transparents</strong> :
-                  éligibles OPCO, FAFCEA (artisans) et aides Région Grand Est.
+                  diagnostic gratuit, site web pro à 450 € TTC et formations
+                  finançables selon votre statut et l’accord du financeur.
                 </span>
               </li>
             </ul>
@@ -203,7 +211,7 @@ const AgenceIAReimsMarnePage = () => {
           <h2 className="text-2xl font-bold text-white mb-8 text-center">
             Nos prestations pour les entreprises de la Marne
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="p-6 bg-gray-900/50 border border-gray-800 rounded-xl">
               <div className="w-10 h-10 rounded-lg bg-[#6366F1]/20 flex items-center justify-center text-[#6366F1] font-bold mb-4">
                 01
@@ -243,6 +251,29 @@ const AgenceIAReimsMarnePage = () => {
                 locaux à Reims, Fismes ou à Soissons.
               </p>
             </div>
+            <div className="p-6 bg-gray-900/50 border border-[#6366F1]/50 rounded-xl">
+              <div className="w-10 h-10 rounded-lg bg-[#6366F1]/20 flex items-center justify-center text-[#6366F1] font-bold mb-4">
+                04
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2">
+                Site web pro en 7 jours*
+              </h3>
+              <p className="text-sm text-gray-400 mb-4">
+                Une vitrine moderne, rapide et optimisée pour être trouvée
+                localement, livrée en 7 jours* pour 450 € TTC, domaine,
+                hébergement de la première année et SSL inclus.
+              </p>
+              <Link
+                href="/offres/site-web-450"
+                className="text-sm font-semibold text-[#00FFB3] hover:underline"
+              >
+                Voir l’offre Site Web 450 € →
+              </Link>
+              <p className="text-xs text-gray-500 mt-3">
+                *Délai dès réception de vos éléments ou après un brief
+                téléphonique de 15 minutes.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -260,7 +291,12 @@ const AgenceIAReimsMarnePage = () => {
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
-              { ville: "Reims", code: "51100", label: "Cœur économique" },
+              {
+                ville: "Reims",
+                code: "51100",
+                label: "Consultant IA à Reims",
+                href: "/consultant-ia-reims",
+              },
               { ville: "Fismes", code: "51170", label: "Vallée de la Vesle" },
               {
                 ville: "Ville-en-Tardenois",
@@ -276,18 +312,38 @@ const AgenceIAReimsMarnePage = () => {
               { ville: "Tinqueux", code: "51430", label: "Agglomération" },
               { ville: "Bétheny", code: "51700", label: "Agglomération" },
               { ville: "Aÿ-Champagne", code: "51160", label: "Vignoble" },
-            ].map((ville) => (
-              <div
-                key={ville.ville}
-                className="bg-gray-900/60 border border-gray-800 rounded-lg p-4 text-center hover:border-[#00FFB3]/40 transition-colors"
-              >
-                <p className="text-white font-semibold text-sm">
-                  {ville.ville}
-                </p>
-                <p className="text-[#00FFB3] text-xs mt-1">{ville.code}</p>
-                <p className="text-gray-500 text-xs mt-1">{ville.label}</p>
-              </div>
-            ))}
+            ].map((ville) => {
+              const cardClassName =
+                "block bg-gray-900/60 border border-gray-800 rounded-lg p-4 text-center hover:border-[#00FFB3]/40 transition-colors";
+              const cardContent = (
+                <>
+                  <p className="text-white font-semibold text-sm">
+                    {ville.ville}
+                  </p>
+                  <p className="text-[#00FFB3] text-xs mt-1">{ville.code}</p>
+                  <p className="text-gray-500 text-xs mt-1">{ville.label}</p>
+                  {"href" in ville && ville.href ? (
+                    <p className="text-[#00FFB3] text-xs font-semibold mt-2">
+                      Voir la page →
+                    </p>
+                  ) : null}
+                </>
+              );
+
+              return "href" in ville && ville.href ? (
+                <Link
+                  key={ville.ville}
+                  href={ville.href}
+                  className={cardClassName}
+                >
+                  {cardContent}
+                </Link>
+              ) : (
+                <div key={ville.ville} className={cardClassName}>
+                  {cardContent}
+                </div>
+              );
+            })}
           </div>
           <p className="text-center text-xs text-gray-400 italic mt-6">
             Et également : Cormontreuil, Saint-Brice-Courcelles, Loivre,
@@ -300,6 +356,20 @@ const AgenceIAReimsMarnePage = () => {
               Vous êtes à la frontière Marne–Aisne ? Découvrez aussi :
             </p>
             <div className="flex flex-wrap justify-center gap-3 text-sm">
+              <Link
+                href="/consultant-ia-reims"
+                className="text-[#00FFB3] font-semibold hover:underline transition-colors"
+              >
+                → Consultant IA &amp; sites web à Reims
+              </Link>
+              <span className="text-gray-600">•</span>
+              <Link
+                href="/consultant-ia-chateau-thierry"
+                className="text-[#00FFB3] font-semibold hover:underline transition-colors"
+              >
+                → Consultant IA &amp; sites web à Château-Thierry
+              </Link>
+              <span className="text-gray-600">•</span>
               <Link
                 href="/agence-ia-aisne"
                 className="text-[#6366F1] hover:text-[#00FFB3] transition-colors"
@@ -324,9 +394,9 @@ const AgenceIAReimsMarnePage = () => {
               Des formules claires, adaptées aux TPE et PME de la Marne
             </h2>
             <p className="text-gray-400 text-sm">
-              Toutes nos prestations peuvent faire l'objet d'une prise en charge
-              via vos dispositifs de financement (OPCO, FAFCEA pour les
-              artisans, aides Région Grand Est).
+              Les formations peuvent, selon votre statut, faire l’objet d’une
+              demande de prise en charge auprès du FAFCEA ou d’un OPCO, sous
+              réserve d’éligibilité et d’accord préalable du financeur.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -373,7 +443,7 @@ const AgenceIAReimsMarnePage = () => {
                 </p>
               </div>
               <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
-                ✓ Éligible prise en charge OPCO / FAFCEA
+                ✓ Feuille de route chiffrée, sans engagement de mise en place
               </div>
             </div>
           </div>

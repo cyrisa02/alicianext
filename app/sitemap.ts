@@ -109,6 +109,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
     {
+      route: "/consultant-ia-laon",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      route: "/consultant-ia-chateau-thierry",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      route: "/consultant-ia-compiegne",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      route: "/consultant-ia-noyon",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      route: "/consultant-ia-meaux",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      route: "/consultant-ia-reims",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
       route: "/agence-ia-reims-marne",
       priority: 0.8,
       changeFrequency: "monthly" as const,

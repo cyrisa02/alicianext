@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | AlicIA-GPT",
   },
   description:
-    "Consultant en intelligence artificielle intervenant dans l'Oise (60) : Compiègne, Creil, Senlis, Beauvais, Chantilly, Clermont. Audit, automatisation, chatbots et formation IA pour PME, artisans et industries. Solutions souveraines, conformes RGPD et IA Act.",
+    "Consultant en intelligence artificielle intervenant dans l'Oise (60) : Compiègne, Creil, Senlis, Beauvais, Chantilly, Clermont. Audit, automatisation, chatbots et formation IA pour PME, artisans et industries. Solutions conçues pour respecter le RGPD et maîtriser vos données.",
   keywords: [
     "consultant IA Oise",
     "agence IA Compiègne",
@@ -35,7 +35,11 @@ export const metadata: Metadata = {
     "Hauts-de-France",
   ],
   authors: [{ name: "Cyril Gourdon" }],
+  alternates: {
+    canonical: "https://www.alicia-gpt.com/consultant-ia-oise",
+  },
   openGraph: {
+    url: "https://www.alicia-gpt.com/consultant-ia-oise",
     title: "Consultant IA Oise (60) | AlicIA-GPT",
     description:
       "Votre partenaire IA de proximité dans l'Oise. Audit, automatisation et formation pour les entreprises de Compiègne, Creil, Senlis, Beauvais et Chantilly.",
@@ -58,8 +62,8 @@ const ConsultantIAOisePage = () => {
     "@type": "ProfessionalService",
     name: "AlicIA-GPT — Consultant IA Oise",
     description:
-      "Consultant en intelligence artificielle intervenant dans l'Oise (60) : Compiègne, Creil, Senlis, Beauvais, Chantilly, Clermont. Audit, automatisation, chatbots, formation et solutions souveraines conformes RGPD & IA Act.",
-    url: "https://alicia-gpt.com/consultant-ia-oise",
+      "Consultant en intelligence artificielle intervenant dans l'Oise (60) : Compiègne, Creil, Senlis, Beauvais, Chantilly, Clermont. Audit, automatisation, chatbots, formation et solutions conçues pour respecter le RGPD et maîtriser les données sensibles.",
+    url: "https://www.alicia-gpt.com/consultant-ia-oise",
     telephone: "+33615603344",
     email: "contact@alicia-gpt.com",
     founder: {
@@ -68,13 +72,15 @@ const ConsultantIAOisePage = () => {
     },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Soissons",
-      postalCode: "02200",
+      streetAddress: "20 avenue Jean Rostand",
+      addressLocality: "Beauvais",
+      postalCode: "60000",
       addressRegion: "Hauts-de-France",
       addressCountry: "FR",
     },
     areaServed: [
       { "@type": "City", name: "Compiègne" },
+      { "@type": "City", name: "Noyon" },
       { "@type": "City", name: "Creil" },
       { "@type": "City", name: "Senlis" },
       { "@type": "City", name: "Beauvais" },
@@ -148,8 +154,9 @@ const ConsultantIAOisePage = () => {
               <strong className="text-[#00FFB3]">
                 en présentiel ou en visio
               </strong>{" "}
-              avec une garantie absolue : vos données clients, vos process et
-              vos savoir-faire restent chez vous, conformes RGPD et IA Act.
+              avec un objectif clair : garder vos données clients, vos process
+              et vos savoir-faire maîtrisés, dans des solutions conçues pour
+              respecter le RGPD.
             </p>
           </div>
           <div className="bg-gray-900/40 p-6 rounded-xl border border-gray-800 space-y-4">
@@ -171,9 +178,8 @@ const ConsultantIAOisePage = () => {
                   <strong className="text-white">
                     Souveraineté des données
                   </strong>{" "}
-                  : solutions locales (Ollama, Mistral) pour protéger vos
-                  fichiers clients et vos process, aucune fuite vers le cloud
-                  GAFAM.
+                  : solutions locales (Ollama, Mistral) ou cloud maîtrisé, pour
+                  limiter les transferts de données sensibles.
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -188,8 +194,8 @@ const ConsultantIAOisePage = () => {
                 <span className="text-[#00FFB3] font-bold">✓</span>
                 <span>
                   <strong className="text-white">Tarifs transparents</strong> :
-                  éligibles OPCO, FAFCEA (artisans) et aides Région
-                  Hauts-de-France.
+                  diagnostic gratuit, site web pro à 450 € TTC et formations
+                  finançables selon votre statut et l’accord du financeur.
                 </span>
               </li>
             </ul>
@@ -201,7 +207,7 @@ const ConsultantIAOisePage = () => {
           <h2 className="text-2xl font-bold text-white mb-8 text-center">
             Nos prestations pour les entreprises de l'Oise
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="p-6 bg-gray-900/50 border border-gray-800 rounded-xl">
               <div className="w-10 h-10 rounded-lg bg-[#6366F1]/20 flex items-center justify-center text-[#6366F1] font-bold mb-4">
                 01
@@ -241,6 +247,29 @@ const ConsultantIAOisePage = () => {
                 locaux ou à Soissons.
               </p>
             </div>
+            <div className="p-6 bg-gray-900/50 border border-[#6366F1]/50 rounded-xl">
+              <div className="w-10 h-10 rounded-lg bg-[#6366F1]/20 flex items-center justify-center text-[#6366F1] font-bold mb-4">
+                04
+              </div>
+              <h3 className="text-lg font-semibold text-white mb-2">
+                Site web pro en 7 jours*
+              </h3>
+              <p className="text-sm text-gray-400 mb-4">
+                Une vitrine moderne, rapide et optimisée pour être trouvée
+                localement, livrée en 7 jours* pour 450 € TTC, domaine,
+                hébergement de la première année et SSL inclus.
+              </p>
+              <Link
+                href="/offres/site-web-450"
+                className="text-sm font-semibold text-[#00FFB3] hover:underline"
+              >
+                Voir l’offre Site Web 450 € →
+              </Link>
+              <p className="text-xs text-gray-500 mt-3">
+                *Délai dès réception de vos éléments ou après un brief
+                téléphonique de 15 minutes.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -261,7 +290,8 @@ const ConsultantIAOisePage = () => {
               {
                 ville: "Compiègne",
                 code: "60200",
-                label: "Pôle universitaire & industriel",
+                label: "Consultant IA à Compiègne",
+                href: "/consultant-ia-compiegne",
               },
               {
                 ville: "Creil",
@@ -294,25 +324,46 @@ const ConsultantIAOisePage = () => {
                 label: "Pôle industriel",
               },
               {
-                ville: "Méru",
-                code: "60110",
-                label: "Tabletterie & ameublement",
+                ville: "Noyon",
+                code: "60400",
+                label: "Consultant IA à Noyon",
+                href: "/consultant-ia-noyon",
               },
-            ].map((ville) => (
-              <div
-                key={ville.ville}
-                className="bg-gray-900/60 border border-gray-800 rounded-lg p-4 text-center hover:border-[#00FFB3]/40 transition-colors"
-              >
-                <p className="text-white font-semibold text-sm">
-                  {ville.ville}
-                </p>
-                <p className="text-[#00FFB3] text-xs mt-1">{ville.code}</p>
-                <p className="text-gray-500 text-xs mt-1">{ville.label}</p>
-              </div>
-            ))}
+            ].map((ville) => {
+              const cardClassName =
+                "block bg-gray-900/60 border border-gray-800 rounded-lg p-4 text-center hover:border-[#00FFB3]/40 transition-colors";
+              const cardContent = (
+                <>
+                  <p className="text-white font-semibold text-sm">
+                    {ville.ville}
+                  </p>
+                  <p className="text-[#00FFB3] text-xs mt-1">{ville.code}</p>
+                  <p className="text-gray-500 text-xs mt-1">{ville.label}</p>
+                  {"href" in ville && ville.href ? (
+                    <p className="text-[#00FFB3] text-xs font-semibold mt-2">
+                      Voir la page →
+                    </p>
+                  ) : null}
+                </>
+              );
+
+              return "href" in ville && ville.href ? (
+                <Link
+                  key={ville.ville}
+                  href={ville.href}
+                  className={cardClassName}
+                >
+                  {cardContent}
+                </Link>
+              ) : (
+                <div key={ville.ville} className={cardClassName}>
+                  {cardContent}
+                </div>
+              );
+            })}
           </div>
           <p className="text-center text-xs text-gray-400 italic mt-6">
-            Et également : Pont-Sainte-Maxence, Crepy-en-Valois, Noyon,
+            Et également : Pont-Sainte-Maxence, Crépy-en-Valois, Méru,
             Liancourt, Mouy, Bresles, Crèvecœur-le-Grand…
           </p>
 
@@ -323,6 +374,20 @@ const ConsultantIAOisePage = () => {
               Découvrez aussi :
             </p>
             <div className="flex flex-wrap justify-center gap-3 text-sm">
+              <Link
+                href="/consultant-ia-compiegne"
+                className="text-[#00FFB3] font-semibold hover:underline transition-colors"
+              >
+                → Consultant IA &amp; sites web à Compiègne
+              </Link>
+              <span className="text-gray-600">•</span>
+              <Link
+                href="/consultant-ia-noyon"
+                className="text-[#00FFB3] font-semibold hover:underline transition-colors"
+              >
+                → Consultant IA &amp; sites web à Noyon
+              </Link>
+              <span className="text-gray-600">•</span>
               <Link
                 href="/agence-ia-aisne"
                 className="text-[#6366F1] hover:text-[#00FFB3] transition-colors"
@@ -354,9 +419,9 @@ const ConsultantIAOisePage = () => {
               Des formules claires, adaptées aux TPE et PME de l'Oise
             </h2>
             <p className="text-gray-400 text-sm">
-              Toutes nos prestations peuvent faire l'objet d'une prise en charge
-              via vos dispositifs de financement (OPCO, FAFCEA pour les
-              artisans, aides Région Hauts-de-France).
+              Les formations peuvent, selon votre statut, faire l’objet d’une
+              demande de prise en charge auprès du FAFCEA ou d’un OPCO, sous
+              réserve d’éligibilité et d’accord préalable du financeur.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
@@ -403,7 +468,7 @@ const ConsultantIAOisePage = () => {
                 </p>
               </div>
               <div className="border-t border-gray-800 pt-4 text-xs text-gray-400">
-                ✓ Éligible prise en charge OPCO / FAFCEA
+                ✓ Feuille de route chiffrée, sans engagement de mise en place
               </div>
             </div>
           </div>

@@ -6,8 +6,8 @@ const Footer: React.FC = () => {
   return (
     <footer className="bg-black border-t border-gray-800/50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        {/* Section principale en 4 colonnes */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        {/* Section principale en 5 colonnes */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr_1fr] gap-8 mb-8">
           {/* Colonne 1 : Marque & Contact */}
           <div className="text-center lg:text-left">
             <Link
@@ -17,10 +17,10 @@ const Footer: React.FC = () => {
               Alic<span className="text-[#6366F1]">IA</span>-GPT
             </Link>
             <p className="text-gray-400 text-sm mb-4">
-              Activité de conseil en Intelligence Artificielle portée par Cyril
-              Gourdon, entrepreneur-salarié de la coopérative ESSOR. Basé à
-              Soissons, il accompagne les entreprises locales dans leur
-              transformation digitale.
+              Activité de conseil en Intelligence Artificielle portée par la
+              coopérative ESSOR dans le cadre d’un Contrat d’Appui au Projet
+              d’Entreprise (CAPE). Basé à Soissons, Cyril Gourdon accompagne les
+              artisans et TPE dans leur transformation digitale.
             </p>
             <div className="space-y-2 text-sm text-gray-400">
               <p>Siège ESSOR : 20 avenue Jean Rostand, 60000 Beauvais</p>
@@ -112,10 +112,10 @@ const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Colonne 3 : Zone d'intervention */}
+          {/* Colonne 3 : Départements d'intervention */}
           <div className="text-center lg:text-left">
             <h3 className="text-white font-semibold mb-4">
-              Zone d'intervention
+              Départements d’intervention
             </h3>
             <ul className="space-y-2 text-sm text-gray-400">
               <li>
@@ -161,7 +161,72 @@ const Footer: React.FC = () => {
             </ul>
           </div>
 
-          {/* Colonne 4 : Informations Légales */}
+          {/* Colonne 4 : Pages villes */}
+          <div className="text-center lg:text-left">
+            <h3 className="text-white font-semibold mb-4">
+              Consultant IA par ville
+            </h3>
+            <ul className="space-y-2 text-sm text-gray-400">
+              <li>
+                <Link
+                  href="/agence-ia-aisne"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Soissons
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consultant-ia-laon"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Laon
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consultant-ia-chateau-thierry"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Château-Thierry
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consultant-ia-compiegne"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Compiègne
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consultant-ia-noyon"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Noyon
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consultant-ia-meaux"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Meaux
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/consultant-ia-reims"
+                  className="hover:text-white transition-colors"
+                >
+                  Consultant IA à Reims
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Colonne 5 : Informations Légales */}
           <div className="text-center lg:text-left">
             <h3 className="text-white font-semibold mb-4">
               Informations Légales
