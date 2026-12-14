@@ -29,6 +29,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
       changeFrequency: "monthly" as const,
     },
+
+    {
+      route: "/formation-ia-financement-artisans-tpe",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+
     {
       route: "/offres/audit-express-ia",
       priority: 0.7,

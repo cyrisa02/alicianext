@@ -232,8 +232,20 @@ const FormationsPage = () => {
             <p className="text-gray-400 text-sm">
               Toutes nos sessions de formation en présentiel (dans vos locaux ou
               à Soissons) ou en visioconférence sont éligibles aux prises en
-              charge de formation professionnelle (**OPCO**, **FAFCEA** pour les
+              charge de formation professionnelle (
+              <strong className="text-gray-300">OPCO</strong>,{" "}
+              <strong className="text-gray-300">FAFCEA</strong> pour les
               artisans).
+            </p>
+            <p className="text-sm mt-3 text-gray-400">
+              Vous êtes artisan, dirigeant TNS ou responsable d'équipe ?
+              Découvrez quel financement est adapté à votre statut :{" "}
+              <a
+                href="/formation-ia-financement-artisans-tpe"
+                className="text-[#00FFB3] hover:text-[#00FFB3]/80 underline underline-offset-2 font-medium transition-colors"
+              >
+                Voir les modalités de financement FAFCEA / OPCO →
+              </a>
             </p>
           </div>
 
