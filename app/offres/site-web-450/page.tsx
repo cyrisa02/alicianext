@@ -40,6 +40,34 @@ export const metadata: Metadata = {
   },
 };
 
+const faqItems = [
+  {
+    question: "Que comprend exactement l'offre site web vitrine à 450 € TTC ?",
+    answer:
+      "Le forfait de 450 € TTC (soit 375 € HT) comprend la création du site vitrine sur-mesure, l'optimisation de base pour le référencement local et les moteurs IA, la conformité RGPD, ainsi que l'hébergement et le nom de domaine offerts la 1ʳᵉ année.",
+  },
+  {
+    question: "Quel est le délai de livraison du site ?",
+    answer:
+      "Le site est livré en 7 jours à compter de la réception de vos éléments (textes, photos) ou après un brief téléphonique de 15 minutes au cours duquel nous rédigeons les contenus pour vous.",
+  },
+  {
+    question: "À qui appartient le nom de domaine ?",
+    answer:
+      "Le nom de domaine (par exemple votre-entreprise.fr) est enregistré à votre nom. Vous en restez le propriétaire légal.",
+  },
+  {
+    question: "Que se passe-t-il après la première année ?",
+    answer:
+      "Dès la 2ᵉ année, un Pack Sérénité optionnel à 25 € TTC/mois couvre l'hébergement, le nom de domaine, le certificat SSL, les sauvegardes, les mises à jour et 1 heure de modifications.",
+  },
+  {
+    question: "Dans quelles zones géographiques intervenez-vous ?",
+    answer:
+      "Nous accompagnons les artisans, commerçants et TPE notamment à Soissons, Laon, Reims, Compiègne et Meaux, ainsi que dans l'Aisne, l'Oise, la Marne et la Seine-et-Marne.",
+  },
+];
+
 // Passage à un schéma "Service" plus cohérent qu'un "SoftwareApplication" pour une prestation
 const serviceData = {
   "@context": "https://schema.org",
@@ -48,6 +76,7 @@ const serviceData = {
   description:
     "Site web vitrine clé en main pour artisans et commerçants. Design moderne, optimisé pour le référencement local et les recommandations par assistants IA, conforme RGPD. Délai de 7 jours après réception des éléments.",
   serviceType: "Création de site web",
+  url: "https://www.alicia-gpt.com/offres/site-web-450",
   provider: {
     "@type": "ProfessionalService",
     "@id": "https://www.alicia-gpt.com/#organization",
@@ -89,10 +118,24 @@ const serviceData = {
   },
 };
 
+const faqData = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
+};
+
 export default function SiteWeb450Page() {
   return (
     <div className="bg-[#0A0A0A] text-gray-300 antialiased min-h-screen pt-24 pb-16">
       <JsonLd data={serviceData} />
+      <JsonLd data={faqData} />
       <main className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
         {/* Fil d'Ariane */}
         <nav className="mb-8 text-sm">
@@ -397,6 +440,28 @@ export default function SiteWeb450Page() {
                 d'un travail au rabais.
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* Section FAQ */}
+        <section className="mb-12 p-8 bg-gray-900/60 border border-gray-800 rounded-2xl">
+          <h2 className="text-2xl font-bold text-white mb-6">
+            Questions fréquentes
+          </h2>
+          <div className="space-y-4">
+            {faqItems.map((item, i) => (
+              <div
+                key={i}
+                className="p-4 bg-gray-900/50 border border-gray-800 rounded-xl"
+              >
+                <h3 className="text-base font-semibold text-white mb-2">
+                  {item.question}
+                </h3>
+                <p className="text-gray-300 text-sm leading-relaxed">
+                  {item.answer}
+                </p>
+              </div>
+            ))}
           </div>
         </section>
 
