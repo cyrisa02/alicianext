@@ -29,7 +29,18 @@ export default function BlogIndex() {
 
   const articles: BlogCard[] = slugs
     .filter((slug) => slug !== featuredGuide.slug)
-    .map((slug) => getArticleBySlug(slug));
+    .map((slug) => {
+      const article = getArticleBySlug(slug);
+
+      return {
+        slug: article.slug,
+        frontmatter: {
+          title: String(article.frontmatter.title ?? ""),
+          date: String(article.frontmatter.date ?? ""),
+          description: String(article.frontmatter.description ?? ""),
+        },
+      };
+    });
 
   articles.push(featuredGuide);
 
